@@ -548,5 +548,9 @@
   "Köpet saknar fullständig bekräftelse. Nya köp är spärrade för att undvika dubbel debitering. Kontrollera köpet i App Store eller Google Play.": "premiumUncertainCheckout",
   "Välj ett kortare lösenord.": "chooseShorterPassword",
   "Notiser": "notificationSettingsTitle",
-  "Hantera notiser i mobilens inställningar.": "notificationSettingsDescription"
+  "Hantera notiser i mobilens inställningar.": "notificationSettingsDescription",
+  "Du har inga Superlikes kvar.": "noSuperlikesRemaining",
+  "Superlike skickad ⭐": "superlikeSent",
+  "Lösenordet stämmer inte. Kontot har inte ändrats.": "incorrectAccountPassword",
+  "Din verifieringskod för ZULLO är {value0}.\n\nDen går ut om 15 minuter. Dela aldrig koden med någon.\nOm du inte har begärt ett ZULLO-konto kan du ignorera det här mejlet.": "verificationEmailBody"
 }

@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "आपके पासवर्ड में कम से कम 8 अक्षर होने चाहिए।",
   "man": "पुरुष",
   "maximumDistanceValue0Km": "अधिकतम दूरी · {value0} किमी",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium के साथ आप उन लोगों को देख सकते हैं जिन्होंने आपको लाइक किया है। आपके Superlikes Premium के बिना भी यहाँ दिखते हैं।",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium के साथ आप उन लोगों को देख सकते हैं जिन्होंने आपको लाइक किया है। आपको मिले Superlikes Premium के बिना भी यहाँ दिखते हैं।",
   "messages": "संदेश",
   "yourMessageCouldNotBeConfirmedTryAgain": "आपके संदेश की पुष्टि नहीं हो सकी। फिर कोशिश करें।",
   "myLifestyle": "मेरी जीवनशैली",
@@ -384,7 +384,7 @@
   "updateMyLocation": "मेरा स्थान अपडेट करें",
   "updateWhileIUseTheApp": "ऐप इस्तेमाल करते समय अपडेट करें",
   "refreshBalance": "बैलेंस रीफ़्रेश करें",
-  "yourUploadHasEndedSelectThePhotoAgain": "आपका अपलोड समाप्त हो गया है। फ़ोटो फिर चुनें।",
+  "yourUploadHasEndedSelectThePhotoAgain": "आपके अपलोड सत्र की समय-सीमा समाप्त हो गई है। फ़ोटो फिर चुनें।",
   "yourUploadCouldNotBeConfirmedTryAgain": "आपके अपलोड की पुष्टि नहीं हो सकी। फिर कोशिश करें।",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "आपके अपलोड की पुष्टि नहीं हो सकी। कनेक्शन जाँचें और फिर कोशिश करें।",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "और संभावनाएँ खोजें। मैच करना और चैट मुफ़्त हैं।",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "इस खरीदारी की पूरी पुष्टि अभी नहीं हुई है। दो बार शुल्क लगने से बचाने के लिए नई खरीदारी रोक दी गई है। App Store या Google Play में खरीदारी की स्थिति देखें।",
   "chooseShorterPassword": "छोटा पासवर्ड चुनें।",
   "notificationSettingsTitle": "सूचनाएँ",
-  "notificationSettingsDescription": "अपने फ़ोन की सेटिंग में सूचनाएँ प्रबंधित करें।"
+  "notificationSettingsDescription": "अपने फ़ोन की सेटिंग में सूचनाएँ प्रबंधित करें।",
+  "noSuperlikesRemaining": "आपके पास कोई Superlike नहीं बचा है।",
+  "superlikeSent": "Superlike भेज दिया गया ⭐",
+  "incorrectAccountPassword": "पासवर्ड गलत है। आपके खाते में कोई बदलाव नहीं हुआ है।",
+  "verificationEmailBody": "आपका ZULLO सत्यापन कोड {value0} है।\n\nयह 15 मिनट में समाप्त हो जाएगा। यह कोड कभी किसी के साथ साझा न करें।\nअगर आपने ZULLO खाता बनाने का अनुरोध नहीं किया है, तो इस ईमेल को अनदेखा करें।"
 }

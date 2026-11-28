@@ -385,7 +385,10 @@ class _MatchesPageState extends State<MatchesPage> {
                     ? ListView(
                         children: [
                           const SizedBox(height: 140),
-                          Center(child: Text(context.tr(error!))),
+                          Center(
+                              child: Text(context.tr(error!,
+                                  fallback: context.l10n
+                                      .yourRequestCouldNotBeConfirmedTryAgain))),
                         ],
                       )
                     : ListView(

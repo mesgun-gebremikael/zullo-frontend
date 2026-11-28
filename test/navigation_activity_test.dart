@@ -1,3 +1,4 @@
+import 'package:zullo_app/l10n/localization.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -161,8 +162,11 @@ void main() {
     await tester.pumpWidget(MaterialApp(
         home: ProfileTab(authService: auth, commerceClient: _Commerce())));
     await tester.pumpAndSettle();
-    expect(find.text('Kunde inte ladda profil'), findsOneWidget);
-    await tester.tap(find.text('Försök igen'));
+    final strings = tester.element(find.byType(ProfileTab)).l10n;
+    expect(find.text(strings.yourRequestCouldNotBeConfirmedTryAgain),
+        findsOneWidget);
+    expect(find.text('Kunde inte ladda profil'), findsNothing);
+    await tester.tap(find.text(strings.tryAgain));
     await tester.pumpAndSettle();
     expect(find.text('My profile'), findsOneWidget);
     expect(auth.profileCalls, 2);

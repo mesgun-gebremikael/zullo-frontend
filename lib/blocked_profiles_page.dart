@@ -96,7 +96,9 @@ class _BlockedProfilesPageState extends State<BlockedProfilesPage> {
             : _error != null
                 ? Center(
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Text(context.tr(_error!)),
+                    Text(context.tr(_error!,
+                        fallback: context
+                            .l10n.yourRequestCouldNotBeConfirmedTryAgain)),
                     TextButton(
                         onPressed: _load, child: Text(context.l10n.tryAgain))
                   ]))

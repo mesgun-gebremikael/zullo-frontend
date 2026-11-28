@@ -70,7 +70,7 @@ class _RegisterPageState extends State<RegisterPage> {
     } on TimeoutException {
       if (mounted) {
         setState(() => _error =
-            'Servern svarade inte i tid. Kontot kan ha skapats. Prova att logga in.');
+            'Anslutningen tog för lång tid. Kontrollera internet och försök igen.');
       }
     } catch (error) {
       if (mounted) {
@@ -166,10 +166,15 @@ class _RegisterPageState extends State<RegisterPage> {
                 if (_error != null)
                   Padding(
                       padding: const EdgeInsets.only(top: 12),
-                      child: Text(context.tr(_error!),
+                      child: Text(
+                          context.tr(_error!,
+                              fallback: context
+                                  .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                           style: TextStyle(
                               color: Theme.of(context).colorScheme.error),
-                          semanticsLabel: _error)),
+                          semanticsLabel: context.tr(_error!,
+                              fallback: context.l10n
+                                  .yourRequestCouldNotBeConfirmedTryAgain))),
                 if (_suggestedEmail != null)
                   TextButton(
                       onPressed: _isSubmitting

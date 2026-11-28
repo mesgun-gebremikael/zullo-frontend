@@ -119,7 +119,11 @@ class _SplashPageState extends State<SplashPage> {
                 : Column(mainAxisSize: MainAxisSize.min, children: [
                     Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 24),
-                        child: Text(context.tr(_error!), textAlign: TextAlign.center)),
+                        child: Text(
+                            context.tr(_error!,
+                                fallback: context.l10n
+                                    .yourRequestCouldNotBeConfirmedTryAgain),
+                            textAlign: TextAlign.center)),
                     const SizedBox(height: 16),
                     ElevatedButton(
                         onPressed: _checkLogin,

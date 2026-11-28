@@ -101,8 +101,10 @@ class _LikesPageState extends State<LikesPage> {
       await _load(invalidate: true);
     } on CommerceException catch (e) {
       if (mounted && AccountSession.isCurrent(_generation)) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(context.tr(e.message))));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content: Text(context.tr(e.message,
+                fallback:
+                    context.l10n.yourRequestCouldNotBeConfirmedTryAgain))));
       }
     } catch (_) {
       if (mounted && AccountSession.isCurrent(_generation)) {
@@ -140,7 +142,10 @@ class _LikesPageState extends State<LikesPage> {
                                   const Icon(Icons.cloud_off_outlined,
                                       size: 44),
                                   const SizedBox(height: 16),
-                                  Text(context.tr(_error!),
+                                  Text(
+                                      context.tr(_error!,
+                                          fallback: context.l10n
+                                              .yourRequestCouldNotBeConfirmedTryAgain),
                                       textAlign: TextAlign.center),
                                   TextButton(
                                       onPressed: () => _load(invalidate: true),

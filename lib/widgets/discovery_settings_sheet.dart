@@ -214,7 +214,10 @@ class _DiscoverySettingsSheetState extends State<DiscoverySettingsSheet> {
               if (_error != null)
                 Padding(
                     padding: const EdgeInsets.only(bottom: 16),
-                    child: Text(context.tr(_error!),
+                    child: Text(
+                        context.tr(_error!,
+                            fallback: context
+                                .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                         style: const TextStyle(color: Colors.red))),
               FilledButton(
                   onPressed: _busy ? null : _save,

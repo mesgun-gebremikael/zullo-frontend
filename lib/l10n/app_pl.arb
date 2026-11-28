@@ -384,7 +384,7 @@
   "updateMyLocation": "Zaktualizuj moją lokalizację",
   "updateWhileIUseTheApp": "Aktualizuj, gdy używam aplikacji",
   "refreshBalance": "Odśwież saldo",
-  "yourUploadHasEndedSelectThePhotoAgain": "Przesyłanie zostało zakończone. Wybierz zdjęcie ponownie.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Sesja przesyłania wygasła. Wybierz zdjęcie ponownie.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Nie udało się potwierdzić przesłania. Spróbuj ponownie.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Nie udało się potwierdzić przesłania. Sprawdź połączenie i spróbuj ponownie.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Odkryj więcej możliwości. Dopasowania i rozmowy pozostają bezpłatne.",
@@ -442,7 +442,7 @@
   "zulloDiscover": "ZULLO · ODKRYWAJ",
   "value0Superlikes": "{value0} Superlike",
   "value0Km": "{value0} km",
-  "value0Years": "{value0} lat",
+  "value0Years": "Wiek: {value0}",
   "value0UnreadMessages": "{value0}, nieprzeczytane wiadomości",
   "changeYourDistanceAgeRangeAndWhoYouWantTo": "Zmień odległość, zakres wieku i osoby, które chcesz poznać, w filtrach odkrywania.",
   "adjustFilters": "Dostosuj filtry",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Ten zakup nie został jeszcze w pełni potwierdzony. Nowe zakupy są zablokowane, aby uniknąć podwójnego obciążenia. Sprawdź zakup w App Store lub Google Play.",
   "chooseShorterPassword": "Wybierz krótsze hasło.",
   "notificationSettingsTitle": "Powiadomienia",
-  "notificationSettingsDescription": "Zarządzaj powiadomieniami w ustawieniach telefonu."
+  "notificationSettingsDescription": "Zarządzaj powiadomieniami w ustawieniach telefonu.",
+  "noSuperlikesRemaining": "Nie masz już Superlike’ów.",
+  "superlikeSent": "Wysłano Superlike ⭐",
+  "incorrectAccountPassword": "Hasło jest nieprawidłowe. Twoje konto nie zostało zmienione.",
+  "verificationEmailBody": "Twój kod weryfikacyjny ZULLO to {value0}.\n\nWygasa za 15 minut. Nigdy nie udostępniaj tego kodu innym.\nJeśli ta próba utworzenia konta ZULLO nie pochodzi od Ciebie, zignoruj tę wiadomość."
 }

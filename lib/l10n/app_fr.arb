@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Ton mot de passe doit contenir au moins 8 caractères.",
   "man": "Homme",
   "maximumDistanceValue0Km": "Distance maximale · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Avec ZULLO Premium, tu peux voir les personnes qui t’ont liké. Tes Superlikes apparaissent ici même sans Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Avec ZULLO Premium, tu peux voir les personnes qui t’ont liké. Les Superlikes reçus apparaissent ici même sans Premium.",
   "messages": "Messages",
   "yourMessageCouldNotBeConfirmedTryAgain": "Ton message n’a pas pu être confirmé. Réessaie.",
   "myLifestyle": "Mon mode de vie",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Actualiser ma position",
   "updateWhileIUseTheApp": "Actualiser quand j’utilise l’application",
   "refreshBalance": "Actualiser le solde",
-  "yourUploadHasEndedSelectThePhotoAgain": "Ton importation est terminée. Sélectionne à nouveau la photo.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Ta session d’importation a expiré. Sélectionne à nouveau la photo.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Ton importation n’a pas pu être confirmée. Réessaie.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Ton importation n’a pas pu être confirmée. Vérifie ta connexion et réessaie.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Découvre plus de possibilités. Les matchs et les discussions restent gratuits.",
@@ -464,7 +464,7 @@
   "openingYourUnfinishedProfile": "Ouverture de ton profil inachevé…",
   "activateBoost30Minutes": "Activer le Boost · 30 minutes",
   "processing": "Traitement…",
-  "boostActiveRemaining": "Boost actif · {value0} restantes",
+  "boostActiveRemaining": "Boost actif · encore {value0}",
   "currentLocation": "Ta position actuelle",
   "profileStep": "Ton profil · {value0} sur {value1}",
   "savedLocation": "Ta position enregistrée",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Cet achat n’est pas encore entièrement confirmé. Les nouveaux achats sont bloqués pour éviter une double facturation. Vérifie l’achat dans l’App Store ou Google Play.",
   "chooseShorterPassword": "Choisis un mot de passe plus court.",
   "notificationSettingsTitle": "Notifications",
-  "notificationSettingsDescription": "Gère les notifications dans les réglages de ton téléphone."
+  "notificationSettingsDescription": "Gère les notifications dans les réglages de ton téléphone.",
+  "noSuperlikesRemaining": "Tu n’as plus de Superlikes.",
+  "superlikeSent": "Superlike envoyé ⭐",
+  "incorrectAccountPassword": "Le mot de passe est incorrect. Ton compte n’a pas été modifié.",
+  "verificationEmailBody": "Ton code de vérification ZULLO est {value0}.\n\nIl expire dans 15 minutes. Ne partage jamais ce code.\nSi tu n’as pas demandé de compte ZULLO, ignore cet e-mail."
 }

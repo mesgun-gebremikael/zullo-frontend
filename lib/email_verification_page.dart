@@ -165,7 +165,10 @@ class _EmailVerificationPageState extends State<EmailVerificationPage> {
                         if (_error != null)
                           Padding(
                               padding: const EdgeInsets.symmetric(vertical: 12),
-                              child: Text(context.tr(_error!),
+                              child: Text(
+                                  context.tr(_error!,
+                                      fallback: context.l10n
+                                          .yourRequestCouldNotBeConfirmedTryAgain),
                                   style: TextStyle(
                                       color: Theme.of(context)
                                           .colorScheme

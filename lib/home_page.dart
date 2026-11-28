@@ -692,8 +692,8 @@ class _HomePageState extends State<HomePage>
         if (failure is CommerceException &&
             (failure.status == 429 || failure.status == 402)) {
           showToast(dir == SwipeDir.up
-              ? "Du har inga Superlikes kvar ⭐"
-              : "Du har nått like-gränsen ❤️");
+              ? context.l10n.noSuperlikesRemaining
+              : context.l10n.youHaveReachedYourLikeLimit84);
           await Navigator.push(
               context, MaterialPageRoute(builder: (_) => const PremiumPage()));
         } else {
@@ -706,7 +706,7 @@ class _HomePageState extends State<HomePage>
       if (matched && widget.active) {
         await showMatchPopup(other: p);
       } else if (dir == SwipeDir.up) {
-        showToast("Super Like skickad ⭐");
+        showToast(context.l10n.superlikeSent);
       }
     } finally {
       _swipeInFlight = false;
@@ -729,17 +729,19 @@ class _HomePageState extends State<HomePage>
       _feedRevision++;
       _prefetchedProfiles = [];
       await loadFeed();
-      showToast('Senaste swipen ångrades');
+      if (!mounted || !AccountSession.isCurrent(_sessionGeneration)) return;
+      showToast(context.l10n.lastSwipeUndone);
     } on CommerceException catch (error) {
       if (!mounted) return;
       if (error.status == 402) {
         await Navigator.push(
             context, MaterialPageRoute(builder: (_) => const PremiumPage()));
       } else {
-        showToast(error.message);
+        showToast(context.tr(error.message,
+            fallback: context.l10n.yourRequestCouldNotBeConfirmedTryAgain));
       }
     } catch (_) {
-      if (mounted) showToast('Kunde inte ångra. Försök igen.');
+      if (mounted) showToast(context.l10n.couldNotRewindTryAgain);
     } finally {
       _rewindInFlight = false;
     }

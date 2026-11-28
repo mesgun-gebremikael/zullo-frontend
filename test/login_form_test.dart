@@ -1,3 +1,4 @@
+import 'package:zullo_app/l10n/localization.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -31,9 +32,11 @@ void main() {
     await tester.pump();
     expect(auth.calls, 1);
     expect(auth.password, '  valid password  ');
-    auth.result.completeError(AuthRequestException('Kontrollera uppgifterna.'));
+    auth.result.completeError(
+        AuthRequestException('Fel e-postadress eller lösenord.'));
     await tester.pumpAndSettle();
-    expect(find.text('Kontrollera uppgifterna.'), findsOneWidget);
+    final strings = tester.element(find.byType(LoginPage)).l10n;
+    expect(find.text(strings.invalidLoginCredentials), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

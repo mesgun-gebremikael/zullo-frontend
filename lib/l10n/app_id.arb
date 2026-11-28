@@ -66,7 +66,7 @@
   "cancelAnySubscriptionsInTheAppStoreOrGooglePlay": "Batalkan semua langganan di App Store atau Google Play. Menutup akun tidak menghentikan penagihan oleh toko aplikasi.",
   "bahaI": "Bahá’í",
   "hideActivityOnly": "Hanya sembunyikan aktivitas",
-  "onlyPeopleYouLikeCanSeeYourProfile": "Hanya orang yang kamu sukai yang dapat melihat profilmu",
+  "onlyPeopleYouLikeCanSeeYourProfile": "Hanya orang yang sudah kamu beri suka yang dapat melihat profilmu",
   "requestDeletion": "Ajukan penghapusan",
   "confirmWithYourPassword": "Konfirmasi dengan kata sandimu",
   "tellUsMoreAboutYourself": "Ceritakan lebih banyak tentang dirimu",
@@ -461,7 +461,7 @@
   "openYourDraftAgain": "Buka drafmu lagi.",
   "openingTheApp": "Membuka aplikasi…",
   "openingYourUnfinishedProfile": "Membuka profilmu yang belum selesai…",
-  "yourUploadHasEndedSelectThePhotoAgain": "Unggahanmu telah berakhir. Pilih fotonya lagi.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Sesi unggahanmu telah kedaluwarsa. Pilih fotonya lagi.",
   "activateBoost30Minutes": "Aktifkan Boost · 30 menit",
   "processing": "Memproses…",
   "boostActiveRemaining": "Boost aktif · tersisa {value0}",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Pembelian ini belum terkonfirmasi sepenuhnya. Pembelian baru diblokir untuk mencegah penagihan ganda. Periksa pembelian ini di App Store atau Google Play.",
   "chooseShorterPassword": "Pilih kata sandi yang lebih pendek.",
   "notificationSettingsTitle": "Notifikasi",
-  "notificationSettingsDescription": "Kelola notifikasi di pengaturan ponselmu."
+  "notificationSettingsDescription": "Kelola notifikasi di pengaturan ponselmu.",
+  "noSuperlikesRemaining": "Kamu tidak punya Superlike tersisa.",
+  "superlikeSent": "Superlike terkirim ⭐",
+  "incorrectAccountPassword": "Kata sandi salah. Akunmu belum diubah.",
+  "verificationEmailBody": "Kode verifikasi ZULLO-mu adalah {value0}.\n\nKode ini kedaluwarsa dalam 15 menit. Jangan pernah membagikan kode ini kepada siapa pun.\nJika kamu tidak meminta akun ZULLO, abaikan email ini."
 }

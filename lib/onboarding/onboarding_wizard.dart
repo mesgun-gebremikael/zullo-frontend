@@ -593,7 +593,10 @@ class _OnboardingWizardState extends State<OnboardingWizard>
                           if (_error != null || setup.error != null)
                             Padding(
                                 padding: const EdgeInsets.only(top: 16),
-                                child: Text(context.tr(_error ?? setup.error!),
+                                child: Text(
+                                    context.tr(_error ?? setup.error!,
+                                        fallback: context.l10n
+                                            .yourRequestCouldNotBeConfirmedTryAgain),
                                     style: const TextStyle(
                                         color: Color(0xFFB42318)))),
                           if (setup.error != null)

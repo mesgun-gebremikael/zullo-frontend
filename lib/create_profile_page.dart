@@ -184,14 +184,14 @@ class _CreateProfilePageState extends State<CreateProfilePage> {
       }
 
       setState(() {
-        _error = "Kunde inte spara profil: ${res.statusCode} ${res.body}";
+        _error = 'Kunde inte bekräfta begäran. Försök igen.';
         _isLoading = false;
       });
     } catch (e) {
       if (!mounted) return;
 
       setState(() {
-        _error = "Nätverksfel: $e";
+        _error = 'Kunde inte ansluta. Kontrollera internet och försök igen.';
         _isLoading = false;
       });
     }
@@ -252,7 +252,10 @@ class _CreateProfilePageState extends State<CreateProfilePage> {
               decoration: InputDecoration(
                 labelText: context.l10n.whatAreYouLookingFor,
               ),
-              items: intentionOptions.entries.map((option) => DropdownMenuItem(value: option.key, child: Text(context.tr(option.value)))).toList(),
+              items: intentionOptions.entries
+                  .map((option) => DropdownMenuItem(
+                      value: option.key, child: Text(context.tr(option.value))))
+                  .toList(),
               onChanged: (value) {
                 if (value == null) return;
                 setState(() {
@@ -266,7 +269,11 @@ class _CreateProfilePageState extends State<CreateProfilePage> {
               decoration: InputDecoration(
                 labelText: context.l10n.religion,
               ),
-              items: [DropdownMenuItem(value: '', child: Text(context.l10n.skip)), ...religionOptions.entries.map((option) => DropdownMenuItem(value: option.key, child: Text(context.tr(option.value))))],
+              items: [
+                DropdownMenuItem(value: '', child: Text(context.l10n.skip)),
+                ...religionOptions.entries.map((option) => DropdownMenuItem(
+                    value: option.key, child: Text(context.tr(option.value))))
+              ],
               onChanged: (value) {
                 if (value == null) return;
                 setState(() {
@@ -314,7 +321,9 @@ class _CreateProfilePageState extends State<CreateProfilePage> {
             if (_error != null) ...[
               const SizedBox(height: 12),
               Text(
-                _error!,
+                context.tr(_error!,
+                    fallback:
+                        context.l10n.yourRequestCouldNotBeConfirmedTryAgain),
                 style: const TextStyle(color: Colors.red),
               ),
             ],

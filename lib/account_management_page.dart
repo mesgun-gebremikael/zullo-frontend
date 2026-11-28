@@ -101,7 +101,10 @@ class _AccountManagementPageState extends State<AccountManagementPage> {
                             : context.l10n.pauseAccount))),
             if (_error != null) ...[
               const SizedBox(height: 16),
-              Text(context.tr(_error!),
+              Text(
+                  context.tr(_error!,
+                      fallback:
+                          context.l10n.yourRequestCouldNotBeConfirmedTryAgain),
                   style: const TextStyle(color: Colors.red)),
               if (_paused == null)
                 TextButton(onPressed: _load, child: Text(context.l10n.tryAgain))
@@ -229,7 +232,10 @@ class _AccountRemovalPageState extends State<AccountRemovalPage> {
                 if (_error != null)
                   Padding(
                       padding: const EdgeInsets.symmetric(vertical: 14),
-                      child: Text(context.tr(_error!),
+                      child: Text(
+                          context.tr(_error!,
+                              fallback: context
+                                  .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                           style: const TextStyle(color: Colors.red))),
                 const SizedBox(height: 20),
                 FilledButton(

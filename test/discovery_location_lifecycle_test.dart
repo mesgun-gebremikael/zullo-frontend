@@ -168,7 +168,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(auth.writes, isEmpty);
     expect(tester.widget<Switch>(find.byType(Switch).first).value, isFalse);
-    expect(find.textContaining('Tillåt platsåtkomst'), findsOneWidget);
+    expect(find.textContaining('tillåt platsåtkomst'), findsOneWidget);
     await _dispose(tester);
   });
 }

@@ -132,7 +132,10 @@ class _LoginPageState extends State<LoginPage> {
                                 if (_error != null)
                                   Padding(
                                       padding: const EdgeInsets.only(top: 16),
-                                      child: Text(context.tr(_error!),
+                                      child: Text(
+                                          context.tr(_error!,
+                                              fallback: context.l10n
+                                                  .yourRequestCouldNotBeConfirmedTryAgain),
                                           style: const TextStyle(
                                               color: Color(0xFFB42318)))),
                                 const SizedBox(height: 24),

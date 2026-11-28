@@ -66,7 +66,7 @@
   "cancelAnySubscriptionsInTheAppStoreOrGooglePlay": "Hủy mọi gói đăng ký trong App Store hoặc Google Play. Đóng tài khoản không ngăn cửa hàng tiếp tục tính phí.",
   "bahaI": "Bahá’í",
   "hideActivityOnly": "Chỉ ẩn hoạt động",
-  "onlyPeopleYouLikeCanSeeYourProfile": "Chỉ người bạn thích mới thấy hồ sơ của bạn",
+  "onlyPeopleYouLikeCanSeeYourProfile": "Chỉ những người bạn đã nhấn thích mới thấy hồ sơ của bạn",
   "requestDeletion": "Yêu cầu xóa",
   "confirmWithYourPassword": "Xác nhận bằng mật khẩu",
   "tellUsMoreAboutYourself": "Chia sẻ thêm về bạn",
@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Mật khẩu cần ít nhất 8 ký tự.",
   "man": "Nam",
   "maximumDistanceValue0Km": "Khoảng cách tối đa · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Với ZULLO Premium, bạn có thể xem ai đã thích mình. Superlike nhận được xuất hiện ở đây ngay cả khi không có Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Với ZULLO Premium, bạn có thể xem ai đã thích mình. Superlike bạn nhận được sẽ xuất hiện ở đây ngay cả khi không có Premium.",
   "messages": "Tin nhắn",
   "yourMessageCouldNotBeConfirmedTryAgain": "Không thể xác nhận tin nhắn. Hãy thử lại.",
   "myLifestyle": "Lối sống của tôi",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Cập nhật vị trí của tôi",
   "updateWhileIUseTheApp": "Cập nhật khi tôi dùng ứng dụng",
   "refreshBalance": "Làm mới số dư",
-  "yourUploadHasEndedSelectThePhotoAgain": "Phiên tải lên đã kết thúc. Hãy chọn lại ảnh.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Phiên tải lên của bạn đã hết hạn. Hãy chọn lại ảnh.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Không thể xác nhận ảnh tải lên. Hãy thử lại.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Không thể xác nhận ảnh tải lên. Kiểm tra kết nối rồi thử lại.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Khám phá thêm cơ hội. Tương hợp và trò chuyện luôn miễn phí.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Giao dịch mua này chưa được xác nhận đầy đủ. Các giao dịch mua mới đang bị chặn để tránh tính phí hai lần. Hãy kiểm tra giao dịch mua này trong App Store hoặc Google Play.",
   "chooseShorterPassword": "Chọn mật khẩu ngắn hơn.",
   "notificationSettingsTitle": "Thông báo",
-  "notificationSettingsDescription": "Quản lý thông báo trong phần cài đặt điện thoại."
+  "notificationSettingsDescription": "Quản lý thông báo trong phần cài đặt điện thoại.",
+  "noSuperlikesRemaining": "Bạn không còn lượt Superlike nào.",
+  "superlikeSent": "Đã gửi Superlike ⭐",
+  "incorrectAccountPassword": "Mật khẩu không đúng. Tài khoản của bạn chưa bị thay đổi.",
+  "verificationEmailBody": "Mã xác minh ZULLO của bạn là {value0}.\n\nMã sẽ hết hạn sau 15 phút. Đừng bao giờ chia sẻ mã này với bất kỳ ai.\nNếu bạn không yêu cầu tạo tài khoản ZULLO, hãy bỏ qua email này."
 }

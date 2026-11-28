@@ -138,7 +138,8 @@ class _MainNavigationState extends State<MainNavigation>
     } catch (failure) {
       if (mounted && _sessionActive && attemptedEnable) {
         final message = failure is LocationFailure
-            ? context.tr(failure.message)
+            ? context.tr(failure.message,
+                fallback: context.l10n.yourRequestCouldNotBeConfirmedTryAgain)
             : context.l10n.yourLocationCouldNotBeUpdatedCheckYourConnectionAnd;
         ScaffoldMessenger.of(context)
             .showSnackBar(SnackBar(content: Text(message)));

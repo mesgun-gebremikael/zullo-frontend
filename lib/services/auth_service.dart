@@ -1,4 +1,5 @@
 import 'push_installation_binding.dart';
+import '../l10n/locale_controller.dart';
 import '../models/email_address_validation.dart';
 import 'onboarding_draft_service.dart';
 import '../models/received_likes_summary.dart';
@@ -234,6 +235,10 @@ class AuthService {
     required String password,
   }) async {
     _validateEmail(email, suggest: true);
+    final generation = _generation;
+    await LocaleController.instance.load();
+    AccountSession.check(generation);
+    final locale = LocaleController.instance.resolvedCode;
     final url = Uri.parse('$baseAuthUrl/register');
 
     final response = await _client
@@ -244,6 +249,7 @@ class AuthService {
             if (name.trim().isNotEmpty) 'name': name,
             'email': email,
             'password': password,
+            'locale': locale,
           }),
         )
         .timeout(const Duration(seconds: 90));
@@ -275,10 +281,13 @@ class AuthService {
   Future<EmailVerificationChallenge> resendVerification(
       EmailVerificationChallenge challenge) async {
     final generation = AccountSession.generation;
+    await LocaleController.instance.load();
+    AccountSession.check(generation);
+    final locale = LocaleController.instance.resolvedCode;
     final response = await _transport
         .post(Uri.parse('$baseAuthUrl/resend-verification'),
             headers: {'Content-Type': 'application/json'},
-            body: jsonEncode({'challengeId': challenge.id}))
+            body: jsonEncode({'challengeId': challenge.id, 'locale': locale}))
         .timeout(const Duration(seconds: 30));
     AccountSession.check(generation);
     _checkRateLimit(response);
@@ -795,6 +804,10 @@ class AuthService {
     if (trimmedToken.isEmpty) throw StateError('Device token is empty');
     // Reserve first, so delayed credentials or HTTP cannot reverse account order.
     final reservation = _pushInstallation.reserve();
+    // Persisted manual choice must be known before publishing notification copy.
+    await LocaleController.instance.load();
+    AccountSession.check(generation);
+    final locale = LocaleController.instance.notificationCode;
     final authToken = await _readSessionToken();
     AccountSession.check(generation);
     if (authToken == null || authToken.isEmpty) {
@@ -809,7 +822,8 @@ class AuthService {
             'Content-Type': 'application/json',
             'Authorization': 'Bearer $authToken'
           },
-          body: jsonEncode({'token': trimmedToken, ...metadata.toJson()}),
+          body: jsonEncode(
+              {'token': trimmedToken, 'locale': locale, ...metadata.toJson()}),
         )
         .timeout(const Duration(seconds: 30));
     if (response.statusCode != 200) {

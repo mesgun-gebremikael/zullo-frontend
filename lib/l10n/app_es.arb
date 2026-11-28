@@ -198,7 +198,7 @@
   "iUnderstandThatMyAccountWillBeClosedAndCannot": "Entiendo que mi cuenta se cerrará y no se podrá reactivar.",
   "iDonTHaveChildren": "No tengo hijos",
   "iMLookingFor": "Busco",
-  "iFeelHappiestWhen": "Mi mayor felicidad es cuando…",
+  "iFeelHappiestWhen": "Me siento más feliz cuando…",
   "stillFiguringItOut": "Aún me lo estoy pensando",
   "iWantChildren": "Quiero hijos",
   "iDonTWantChildren": "No quiero hijos",
@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Tu contraseña debe tener al menos 8 caracteres.",
   "man": "Hombre",
   "maximumDistanceValue0Km": "Distancia máxima · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Con ZULLO Premium puedes ver quién te ha dado like. Tus Superlikes aparecen aquí incluso sin Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Con ZULLO Premium puedes ver quién te ha dado like. Los Superlikes recibidos aparecen aquí incluso sin Premium.",
   "messages": "Mensajes",
   "yourMessageCouldNotBeConfirmedTryAgain": "No se pudo confirmar tu mensaje. Inténtalo de nuevo.",
   "myLifestyle": "Mi estilo de vida",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Actualizar mi ubicación",
   "updateWhileIUseTheApp": "Actualizar mientras uso la aplicación",
   "refreshBalance": "Actualizar saldo",
-  "yourUploadHasEndedSelectThePhotoAgain": "Tu subida ha finalizado. Vuelve a seleccionar la foto.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Tu sesión de subida ha caducado. Vuelve a seleccionar la foto.",
   "yourUploadCouldNotBeConfirmedTryAgain": "No se pudo confirmar tu subida. Inténtalo de nuevo.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "No se pudo confirmar tu subida. Comprueba tu conexión e inténtalo de nuevo.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Descubre más posibilidades. Hacer match y chatear sigue siendo gratis.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Esta compra aún no está completamente confirmada. Las nuevas compras están bloqueadas para evitar un cobro duplicado. Revisa la compra en App Store o Google Play.",
   "chooseShorterPassword": "Elige una contraseña más corta.",
   "notificationSettingsTitle": "Notificaciones",
-  "notificationSettingsDescription": "Gestiona las notificaciones en los ajustes de tu teléfono."
+  "notificationSettingsDescription": "Gestiona las notificaciones en los ajustes de tu teléfono.",
+  "noSuperlikesRemaining": "No te quedan Superlikes.",
+  "superlikeSent": "Superlike enviado ⭐",
+  "incorrectAccountPassword": "La contraseña es incorrecta. Tu cuenta no se ha modificado.",
+  "verificationEmailBody": "Tu código de verificación de ZULLO es {value0}.\n\nCaduca en 15 minutos. Nunca compartas este código.\nSi no has solicitado una cuenta de ZULLO, ignora este correo."
 }

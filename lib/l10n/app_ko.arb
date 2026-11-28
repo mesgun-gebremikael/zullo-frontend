@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "비밀번호는 최소 8자여야 해요.",
   "man": "남성",
   "maximumDistanceValue0Km": "최대 거리 · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium으로 나를 좋아하는 사람을 확인할 수 있어요. Superlike는 Premium이 없어도 여기에 표시돼요.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium으로 나에게 좋아요를 보낸 사람을 확인할 수 있어요. 받은 Superlike는 Premium이 없어도 여기에 표시돼요.",
   "messages": "메시지",
   "yourMessageCouldNotBeConfirmedTryAgain": "메시지를 확인하지 못했어요. 다시 시도해 주세요.",
   "myLifestyle": "내 라이프스타일",
@@ -384,7 +384,7 @@
   "updateMyLocation": "내 위치 업데이트",
   "updateWhileIUseTheApp": "앱 사용 중 업데이트",
   "refreshBalance": "잔액 새로 고침",
-  "yourUploadHasEndedSelectThePhotoAgain": "업로드가 종료되었어요. 사진을 다시 선택해 주세요.",
+  "yourUploadHasEndedSelectThePhotoAgain": "업로드 세션이 만료되었어요. 사진을 다시 선택해 주세요.",
   "yourUploadCouldNotBeConfirmedTryAgain": "업로드를 확인하지 못했어요. 다시 시도해 주세요.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "업로드를 확인하지 못했어요. 연결을 확인한 후 다시 시도해 주세요.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "더 많은 가능성을 만나보세요. 매칭과 채팅은 계속 무료예요.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "이 구매는 아직 완전히 확인되지 않았습니다. 중복 결제를 방지하기 위해 새 구매가 차단되어 있습니다. App Store 또는 Google Play에서 해당 구매를 확인해 주세요.",
   "chooseShorterPassword": "더 짧은 비밀번호를 선택해 주세요.",
   "notificationSettingsTitle": "알림",
-  "notificationSettingsDescription": "휴대전화 설정에서 알림을 관리하세요."
+  "notificationSettingsDescription": "휴대전화 설정에서 알림을 관리하세요.",
+  "noSuperlikesRemaining": "남은 Superlike가 없어요.",
+  "superlikeSent": "Superlike를 보냈어요 ⭐",
+  "incorrectAccountPassword": "비밀번호가 올바르지 않습니다. 계정은 변경되지 않았습니다.",
+  "verificationEmailBody": "ZULLO 인증 코드는 {value0}입니다.\n\n이 코드는 15분 후 만료됩니다. 절대로 다른 사람에게 알려주지 마세요.\nZULLO 계정 생성을 요청하지 않았다면 이 이메일을 무시해 주세요."
 }

@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Passordet ditt må ha minst 8 tegn.",
   "man": "Mann",
   "maximumDistanceValue0Km": "Maksimal avstand · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Med ZULLO Premium kan du se personer som har likt deg. Dine Superlikes vises her også uten Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Med ZULLO Premium kan du se hvem som har likt deg. Mottatte Superlikes vises her også uten Premium.",
   "messages": "Meldinger",
   "yourMessageCouldNotBeConfirmedTryAgain": "Meldingen din kunne ikke bekreftes. Prøv igjen.",
   "myLifestyle": "Livsstilen min",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Oppdater posisjonen min",
   "updateWhileIUseTheApp": "Oppdater mens jeg bruker appen",
   "refreshBalance": "Oppdater saldo",
-  "yourUploadHasEndedSelectThePhotoAgain": "Opplastingen din er avsluttet. Velg bildet igjen.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Opplastingsøkten din er utløpt. Velg bildet på nytt.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Opplastingen din kunne ikke bekreftes. Prøv igjen.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Opplastingen din kunne ikke bekreftes. Sjekk tilkoblingen og prøv igjen.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Oppdag flere muligheter. Matching og chatting er fortsatt gratis.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Kjøpet er ennå ikke fullstendig bekreftet. Nye kjøp er sperret for å unngå dobbel belastning. Kontroller kjøpet i App Store eller Google Play.",
   "chooseShorterPassword": "Velg et kortere passord.",
   "notificationSettingsTitle": "Varsler",
-  "notificationSettingsDescription": "Administrer varsler i telefonens innstillinger."
+  "notificationSettingsDescription": "Administrer varsler i telefonens innstillinger.",
+  "noSuperlikesRemaining": "Du har ingen Superlikes igjen.",
+  "superlikeSent": "Superlike sendt ⭐",
+  "incorrectAccountPassword": "Passordet er feil. Kontoen din er ikke endret.",
+  "verificationEmailBody": "Bekreftelseskoden din for ZULLO er {value0}.\n\nDen utløper om 15 minutter. Del aldri denne koden med andre.\nHvis du ikke har bedt om en ZULLO-konto, kan du se bort fra denne e-posten."
 }

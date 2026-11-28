@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "የይለፍ ቃልህ ቢያንስ 8 ፊደላት ሊኖሩት ይገባል።",
   "man": "ወንድ",
   "maximumDistanceValue0Km": "ከፍተኛ ርቀት · {value0} ኪ.ሜ",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "በZULLO Premium የወደዱህን ሰዎች ማየት ትችላለህ። Premium ባይኖርህም Superlikesህ እዚህ ይታያሉ።",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "በZULLO Premium የወደዱህን ሰዎች ማየት ትችላለህ። የተላኩልህ Superlikes Premium ባይኖርህም እዚህ ይታያሉ።",
   "messages": "መልዕክቶች",
   "yourMessageCouldNotBeConfirmedTryAgain": "መልዕክትህ አልተረጋገጠም። እንደገና ሞክር።",
   "myLifestyle": "የአኗኗር ዘይቤዬ",
@@ -384,7 +384,7 @@
   "updateMyLocation": "አካባቢዬን አዘምን",
   "updateWhileIUseTheApp": "ስጠቀም አዘምን",
   "refreshBalance": "ቀሪ ሂሳብ አድስ",
-  "yourUploadHasEndedSelectThePhotoAgain": "የመስቀል ሂደትህ አብቅቷል። ፎቶውን እንደገና ምረጥ።",
+  "yourUploadHasEndedSelectThePhotoAgain": "ፎቶ ለመስቀል የተፈቀደው ጊዜ አልፏል። ፎቶውን እንደገና ምረጥ።",
   "yourUploadCouldNotBeConfirmedTryAgain": "ፎቶ መስቀልህ አልተረጋገጠም። እንደገና ሞክር።",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "ፎቶ መስቀልህ አልተረጋገጠም። ግንኙነትህን ፈትሽና እንደገና ሞክር።",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "ተጨማሪ እድሎችን እወቅ። መተዋደድና መወያየት ነጻ ሆነው ይቀጥላሉ።",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "ይህ ግዢ ገና ሙሉ በሙሉ አልተረጋገጠም። ሁለት ጊዜ እንዳይከፈል አዲስ ግዢ ታግዷል። ግዢውን በ App Store ወይም Google Play ውስጥ ያረጋግጡ።",
   "chooseShorterPassword": "አጠር ያለ የይለፍ ቃል ይምረጡ።",
   "notificationSettingsTitle": "ማሳወቂያዎች",
-  "notificationSettingsDescription": "ማሳወቂያዎችን በስልክዎ ቅንብሮች ውስጥ ያስተዳድሩ።"
+  "notificationSettingsDescription": "ማሳወቂያዎችን በስልክዎ ቅንብሮች ውስጥ ያስተዳድሩ።",
+  "noSuperlikesRemaining": "ምንም Superlikes አልቀሩህም።",
+  "superlikeSent": "Superlike ተልኳል ⭐",
+  "incorrectAccountPassword": "የይለፍ ቃሉ ትክክል አይደለም። መለያህ አልተለወጠም።",
+  "verificationEmailBody": "የZULLO ማረጋገጫ ኮድዎ {value0} ነው።\n\nየኮዱ የጊዜ ገደብ 15 ደቂቃ ነው። ይህን ኮድ ለማንም አያጋሩ።\nየZULLO መለያ ለመፍጠር ካልጠየቁ፣ ይህን ኢሜይል ችላ ይበሉ።"
 }

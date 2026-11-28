@@ -160,7 +160,9 @@ class _DiscoveryLocationPageState extends State<DiscoveryLocationPage>
               child: error == null
                   ? const CircularProgressIndicator()
                   : Column(mainAxisSize: MainAxisSize.min, children: [
-                      Text(context.tr(error!)),
+                      Text(context.tr(error!,
+                          fallback: context
+                              .l10n.yourRequestCouldNotBeConfirmedTryAgain)),
                       TextButton(
                           onPressed: _load, child: Text(context.l10n.tryAgain))
                     ]))
@@ -172,7 +174,10 @@ class _DiscoveryLocationPageState extends State<DiscoveryLocationPage>
               if (error != null)
                 Padding(
                     padding: const EdgeInsets.only(bottom: 16),
-                    child: Text(context.tr(error!),
+                    child: Text(
+                        context.tr(error!,
+                            fallback: context
+                                .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                         style: const TextStyle(color: Colors.red))),
               Container(
                   padding: const EdgeInsets.all(20),

@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Sua senha precisa ter pelo menos 8 caracteres.",
   "man": "Homem",
   "maximumDistanceValue0Km": "Distância máxima · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Com o ZULLO Premium, você vê quem curtiu seu perfil. Seus Superlikes aparecem aqui mesmo sem Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Com o ZULLO Premium, você vê quem curtiu seu perfil. Os Superlikes recebidos aparecem aqui mesmo sem Premium.",
   "messages": "Mensagens",
   "yourMessageCouldNotBeConfirmedTryAgain": "Não foi possível confirmar sua mensagem. Tente novamente.",
   "myLifestyle": "Meu estilo de vida",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Atualizar minha localização",
   "updateWhileIUseTheApp": "Atualizar enquanto uso o aplicativo",
   "refreshBalance": "Atualizar saldo",
-  "yourUploadHasEndedSelectThePhotoAgain": "Seu envio terminou. Selecione a foto novamente.",
+  "yourUploadHasEndedSelectThePhotoAgain": "A sessão de envio expirou. Selecione a foto novamente.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Não foi possível confirmar seu envio. Tente novamente.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Não foi possível confirmar seu envio. Verifique a conexão e tente novamente.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Descubra mais possibilidades. Dar match e conversar continuam gratuitos.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Esta compra ainda não foi totalmente confirmada. Novas compras estão bloqueadas para evitar uma cobrança duplicada. Confira a compra na App Store ou no Google Play.",
   "chooseShorterPassword": "Escolha uma senha mais curta.",
   "notificationSettingsTitle": "Notificações",
-  "notificationSettingsDescription": "Gerencie as notificações nas configurações do seu celular."
+  "notificationSettingsDescription": "Gerencie as notificações nas configurações do seu celular.",
+  "noSuperlikesRemaining": "Você não tem mais Superlikes.",
+  "superlikeSent": "Superlike enviado ⭐",
+  "incorrectAccountPassword": "A senha está incorreta. Sua conta não foi alterada.",
+  "verificationEmailBody": "Seu código de verificação do ZULLO é {value0}.\n\nEle expira em 15 minutos. Nunca compartilhe este código.\nSe você não solicitou uma conta no ZULLO, ignore este e-mail."
 }

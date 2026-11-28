@@ -222,7 +222,7 @@
   "yourRequestCouldNotBeConfirmedTryAgain": "Je verzoek kon niet worden bevestigd. Probeer het opnieuw.",
   "yourPurchaseCouldNotBeConfirmedTryAgainOrRestore": "Je aankoop kon niet worden bevestigd. Probeer het opnieuw of herstel aankopen.",
   "yourChangeCouldNotBeConfirmedTryAgain": "Je wijziging kon niet worden bevestigd. Probeer het opnieuw.",
-  "couldNotLikeThisPersonBackTryAgain": "Deze persoon kon geen like terugkrijgen. Probeer het opnieuw.",
+  "couldNotLikeThisPersonBackTryAgain": "Het is niet gelukt deze persoon terug te liken. Probeer het opnieuw.",
   "premiumCouldNotBeLoadedTryAgain": "Premium kon niet worden geladen. Probeer het opnieuw.",
   "blockedProfilesCouldNotBeLoaded": "Geblokkeerde profielen konden niet worden geladen.",
   "yourUnfinishedProfileCouldNotBeLoadedYourSavedAnswers": "Je onvoltooide profiel kon niet worden geladen. Je opgeslagen antwoorden zijn niet gewijzigd.",
@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Je wachtwoord moet minimaal 8 tekens bevatten.",
   "man": "Man",
   "maximumDistanceValue0Km": "Maximale afstand · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Met ZULLO Premium kun je zien wie je heeft geliket. Je Superlikes verschijnen hier ook zonder Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Met ZULLO Premium kun je zien wie je heeft geliket. Ontvangen Superlikes verschijnen hier ook zonder Premium.",
   "messages": "Berichten",
   "yourMessageCouldNotBeConfirmedTryAgain": "Je bericht kon niet worden bevestigd. Probeer het opnieuw.",
   "myLifestyle": "Mijn levensstijl",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Mijn locatie bijwerken",
   "updateWhileIUseTheApp": "Bijwerken terwijl ik de app gebruik",
   "refreshBalance": "Saldo vernieuwen",
-  "yourUploadHasEndedSelectThePhotoAgain": "Je upload is beëindigd. Selecteer de foto opnieuw.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Je uploadsessie is verlopen. Selecteer de foto opnieuw.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Je upload kon niet worden bevestigd. Probeer het opnieuw.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Je upload kon niet worden bevestigd. Controleer je verbinding en probeer het opnieuw.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Ontdek meer mogelijkheden. Matchen en chatten blijven gratis.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Deze aankoop is nog niet volledig bevestigd. Nieuwe aankopen zijn geblokkeerd om een dubbele afschrijving te voorkomen. Controleer de aankoop in de App Store of Google Play.",
   "chooseShorterPassword": "Kies een korter wachtwoord.",
   "notificationSettingsTitle": "Meldingen",
-  "notificationSettingsDescription": "Beheer meldingen in de instellingen van je telefoon."
+  "notificationSettingsDescription": "Beheer meldingen in de instellingen van je telefoon.",
+  "noSuperlikesRemaining": "Je hebt geen Superlikes meer.",
+  "superlikeSent": "Superlike verzonden ⭐",
+  "incorrectAccountPassword": "Het wachtwoord is onjuist. Je account is niet gewijzigd.",
+  "verificationEmailBody": "Je ZULLO-verificatiecode is {value0}.\n\nDe code verloopt over 15 minuten. Deel deze code nooit met anderen.\nAls je geen ZULLO-account hebt aangevraagd, kun je deze e-mail negeren."
 }

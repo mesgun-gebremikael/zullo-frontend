@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "パスワードは8文字以上必要です。",
   "man": "男性",
   "maximumDistanceValue0Km": "最大距離・{value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premiumでは、あなたにいいねした人を確認できます。SuperlikeはPremiumがなくてもここに表示されます。",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premiumでは、あなたにいいねした人を確認できます。あなたが受け取ったSuperlikeは、Premiumがなくてもここに表示されます。",
   "messages": "メッセージ",
   "yourMessageCouldNotBeConfirmedTryAgain": "メッセージを確認できませんでした。もう一度お試しください。",
   "myLifestyle": "私のライフスタイル",
@@ -384,7 +384,7 @@
   "updateMyLocation": "現在地を更新",
   "updateWhileIUseTheApp": "アプリの使用中に更新",
   "refreshBalance": "残高を更新",
-  "yourUploadHasEndedSelectThePhotoAgain": "アップロードが終了しました。写真をもう一度選択してください。",
+  "yourUploadHasEndedSelectThePhotoAgain": "アップロードセッションの有効期限が切れました。写真をもう一度選択してください。",
   "yourUploadCouldNotBeConfirmedTryAgain": "アップロードを確認できませんでした。もう一度お試しください。",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "アップロードを確認できませんでした。接続を確認して、もう一度お試しください。",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "出会いの可能性を広げましょう。マッチとチャットは引き続き無料です。",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "この購入はまだ完全に確認できていません。二重請求を防ぐため、新たな購入を停止しています。App Store または Google Play でこの購入を確認してください。",
   "chooseShorterPassword": "もっと短いパスワードを選んでください。",
   "notificationSettingsTitle": "通知",
-  "notificationSettingsDescription": "スマートフォンの設定で通知を管理できます。"
+  "notificationSettingsDescription": "スマートフォンの設定で通知を管理できます。",
+  "noSuperlikesRemaining": "残りのSuperlikeがありません。",
+  "superlikeSent": "Superlikeを送りました ⭐",
+  "incorrectAccountPassword": "パスワードが正しくありません。アカウントは変更されていません。",
+  "verificationEmailBody": "ZULLOの確認コードは {value0} です。\n\nこのコードは15分後に有効期限が切れます。絶対に他の人に教えないでください。\nZULLOアカウントの作成をリクエストしていない場合は、このメールを無視してください。"
 }

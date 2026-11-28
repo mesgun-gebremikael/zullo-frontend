@@ -379,6 +379,8 @@ class _ZulloAppState extends State<ZulloApp> {
         debugShowCheckedModeBanner: false,
         theme: zulloTheme(),
         builder: (context, child) => LocalizedNotificationChannel(
+          notificationLocale: LocaleController.instance.notificationCode,
+          onLocaleChanged: (_) => AuthService().syncPushToken(),
           onChange: (name, description) async {
             await flutterLocalNotificationsPlugin
                 .resolvePlatformSpecificImplementation<

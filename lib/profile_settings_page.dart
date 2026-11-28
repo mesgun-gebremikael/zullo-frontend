@@ -106,8 +106,10 @@ class _ProfileSettingsPageState extends State<ProfileSettingsPage> {
                     activityOnly: showActivity == false && incognito != true)));
         if (_active) await _loadPrivacy();
       } else {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(context.tr(error.message))));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content: Text(context.tr(error.message,
+                fallback:
+                    context.l10n.yourRequestCouldNotBeConfirmedTryAgain))));
       }
     } catch (_) {
       if (mounted && _active) {

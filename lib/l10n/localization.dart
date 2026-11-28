@@ -6,7 +6,7 @@ import 'app_localizations_sv.dart';
 extension ZulloLocalization on BuildContext {
   AppLocalizations get l10n => Localizations.of<AppLocalizations>(this, AppLocalizations) ?? AppLocalizationsSv();
   /// Canonical UI labels only. Never translate user-authored content here.
-  String tr(String source) {
+  String tr(String source, {String? fallback}) {
     switch (source) {
       case "Appspråk": return l10n.languageSettingsTitle;
       case "Följ mobilens språk": return l10n.languageAutomatic;
@@ -528,7 +528,12 @@ extension ZulloLocalization on BuildContext {
       case "Välj ett kortare lösenord.": return l10n.chooseShorterPassword;
       case "Notiser": return l10n.notificationSettingsTitle;
       case "Hantera notiser i mobilens inställningar.": return l10n.notificationSettingsDescription;
+      case "Du har inga Superlikes kvar.": return l10n.noSuperlikesRemaining;
+      case "Superlike skickad ⭐": return l10n.superlikeSent;
+      case "Lösenordet stämmer inte. Kontot har inte ändrats.": return l10n.incorrectAccountPassword;
     }
+    // Error details can contain technical/provider text in another language.
+    if (fallback != null && const ["Nätverksfel: ", "Kunde inte blockera: ", "Kunde inte rapportera: ", "Kunde inte skicka: "].any(source.startsWith)) return fallback;
     {
       final match = RegExp("^Avblockera\\ (.*?)\\?\$", dotAll: true).firstMatch(source);
       if (match != null) { return l10n.unblockPersonQuestion(match.group(1)!); }
@@ -649,6 +654,10 @@ extension ZulloLocalization on BuildContext {
       final match = RegExp("^Ny\\ kod\\ om\\ (.*?)\\ s\$", dotAll: true).firstMatch(source);
       if (match != null) { return l10n.resendEmailCodeCountdown(match.group(1)!); }
     }
-    return source;
+    {
+      final match = RegExp("^Din\\ verifieringskod\\ för\\ ZULLO\\ är\\ (.*?)\\.\\\n\\\nDen\\ går\\ ut\\ om\\ 15\\ minuter\\.\\ Dela\\ aldrig\\ koden\\ med\\ någon\\.\\\nOm\\ du\\ inte\\ har\\ begärt\\ ett\\ ZULLO\\-konto\\ kan\\ du\\ ignorera\\ det\\ här\\ mejlet\\.\$", dotAll: true).firstMatch(source);
+      if (match != null) { return l10n.verificationEmailBody(match.group(1)!); }
+    }
+    return fallback ?? source;
   }
 }

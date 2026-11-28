@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "رمز عبور باید حداقل ۸ نویسه داشته باشد.",
   "man": "مرد",
   "maximumDistanceValue0Km": "حداکثر فاصله · {value0} کیلومتر",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "با ZULLO Premium می‌توانید افرادی را که شما را پسندیده‌اند ببینید. سوپرلایک‌ها حتی بدون Premium هم اینجا نمایش داده می‌شوند.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "با ZULLO Premium می‌توانید افرادی را که شما را پسندیده‌اند ببینید. سوپرلایک‌هایی که دریافت می‌کنید حتی بدون Premium هم اینجا نمایش داده می‌شوند.",
   "messages": "پیام‌ها",
   "yourMessageCouldNotBeConfirmedTryAgain": "تأیید پیام شما ممکن نشد. دوباره تلاش کنید.",
   "myLifestyle": "سبک زندگی من",
@@ -384,7 +384,7 @@
   "updateMyLocation": "به‌روزرسانی موقعیت من",
   "updateWhileIUseTheApp": "به‌روزرسانی هنگام استفاده از برنامه",
   "refreshBalance": "تازه‌کردن موجودی",
-  "yourUploadHasEndedSelectThePhotoAgain": "بارگذاری شما پایان یافته است. عکس را دوباره انتخاب کنید.",
+  "yourUploadHasEndedSelectThePhotoAgain": "مهلت بارگذاری عکس تمام شده است. عکس را دوباره انتخاب کنید.",
   "yourUploadCouldNotBeConfirmedTryAgain": "تأیید بارگذاری ممکن نشد. دوباره تلاش کنید.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "تأیید بارگذاری ممکن نشد. اتصال را بررسی کنید و دوباره تلاش کنید.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "فرصت‌های بیشتری کشف کنید. علاقهٔ دوطرفه و گفتگو رایگان می‌مانند.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "این خرید هنوز به‌طور کامل تأیید نشده است. برای جلوگیری از دوبار کسر شدن مبلغ، خریدهای جدید مسدود شده‌اند. خرید را در App Store یا Google Play بررسی کنید.",
   "chooseShorterPassword": "یک رمز عبور کوتاه‌تر انتخاب کنید.",
   "notificationSettingsTitle": "اعلان‌ها",
-  "notificationSettingsDescription": "اعلان‌ها را در تنظیمات گوشی خود مدیریت کنید."
+  "notificationSettingsDescription": "اعلان‌ها را در تنظیمات گوشی خود مدیریت کنید.",
+  "noSuperlikesRemaining": "سوپرلایکی برایتان باقی نمانده است.",
+  "superlikeSent": "سوپرلایک ارسال شد ⭐",
+  "incorrectAccountPassword": "رمز عبور نادرست است. تغییری در حسابتان ایجاد نشده است.",
+  "verificationEmailBody": "کد تأیید ZULLO شما {value0} است.\n\nاین کد پس از ۱۵ دقیقه منقضی می‌شود. هرگز آن را با کسی به اشتراک نگذارید.\nاگر درخواست ساخت حساب ZULLO نداده‌اید، این ایمیل را نادیده بگیرید."
 }

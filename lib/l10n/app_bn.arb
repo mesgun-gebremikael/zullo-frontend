@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "আপনার পাসওয়ার্ডে অন্তত ৮টি অক্ষর থাকতে হবে।",
   "man": "পুরুষ",
   "maximumDistanceValue0Km": "সর্বোচ্চ দূরত্ব · {value0} কিমি",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium দিয়ে যাঁরা আপনাকে লাইক করেছেন তাঁদের দেখতে পারবেন। Premium ছাড়াও আপনার Superlikes এখানে দেখা যায়।",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "ZULLO Premium দিয়ে যাঁরা আপনাকে লাইক করেছেন তাঁদের দেখতে পারবেন। আপনি যেসব Superlike পেয়েছেন, সেগুলি Premium ছাড়াও এখানে দেখা যায়।",
   "messages": "বার্তা",
   "yourMessageCouldNotBeConfirmedTryAgain": "আপনার বার্তা নিশ্চিত করা যায়নি। আবার চেষ্টা করুন।",
   "myLifestyle": "আমার জীবনযাপন",
@@ -384,7 +384,7 @@
   "updateMyLocation": "আমার অবস্থান হালনাগাদ করুন",
   "updateWhileIUseTheApp": "অ্যাপ ব্যবহারের সময় হালনাগাদ করুন",
   "refreshBalance": "ব্যালেন্স রিফ্রেশ করুন",
-  "yourUploadHasEndedSelectThePhotoAgain": "আপনার আপলোডের সময় শেষ হয়েছে। ছবিটি আবার বেছে নিন।",
+  "yourUploadHasEndedSelectThePhotoAgain": "আপনার আপলোড সেশনের মেয়াদ শেষ হয়েছে। ছবিটি আবার বেছে নিন।",
   "yourUploadCouldNotBeConfirmedTryAgain": "আপনার আপলোড নিশ্চিত করা যায়নি। আবার চেষ্টা করুন।",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "আপনার আপলোড নিশ্চিত করা যায়নি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "আরও সম্ভাবনা আবিষ্কার করুন। ম্যাচ করা ও চ্যাট বিনামূল্যে থাকছে।",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "এই কেনাকাটার সম্পূর্ণ নিশ্চিতকরণ এখনও পাওয়া যায়নি। দুবার টাকা কাটা এড়াতে নতুন কেনাকাটা বন্ধ রাখা হয়েছে। App Store বা Google Play-তে কেনাকাটার তথ্য দেখুন।",
   "chooseShorterPassword": "আরও ছোট পাসওয়ার্ড বেছে নিন।",
   "notificationSettingsTitle": "বিজ্ঞপ্তি",
-  "notificationSettingsDescription": "আপনার ফোনের সেটিংসে বিজ্ঞপ্তি পরিচালনা করুন।"
+  "notificationSettingsDescription": "আপনার ফোনের সেটিংসে বিজ্ঞপ্তি পরিচালনা করুন।",
+  "noSuperlikesRemaining": "আপনার আর কোনো Superlike বাকি নেই।",
+  "superlikeSent": "Superlike পাঠানো হয়েছে ⭐",
+  "incorrectAccountPassword": "পাসওয়ার্ডটি ভুল। আপনার অ্যাকাউন্টে কোনো পরিবর্তন হয়নি।",
+  "verificationEmailBody": "আপনার ZULLO যাচাইকরণ কোড হলো {value0}।\n\nএটির মেয়াদ 15 মিনিট পরে শেষ হবে। এই কোড কখনো কাউকে জানাবেন না।\nআপনি ZULLO অ্যাকাউন্ট খোলার অনুরোধ না করে থাকলে এই ইমেলটি উপেক্ষা করুন।"
 }

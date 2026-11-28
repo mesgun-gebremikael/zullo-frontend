@@ -1497,7 +1497,10 @@ class _EditProfilePageState extends State<EditProfilePage> {
       body: _isLoading
           ? const Center(child: CircularProgressIndicator())
           : _error != null && _displayName.text.isEmpty
-              ? Center(child: Text(context.tr(_error!)))
+              ? Center(
+                  child: Text(context.tr(_error!,
+                      fallback:
+                          context.l10n.yourRequestCouldNotBeConfirmedTryAgain)))
               : _isPreviewMode
                   ? Padding(
                       padding: const EdgeInsets.all(24),
@@ -1655,7 +1658,9 @@ class _EditProfilePageState extends State<EditProfilePage> {
                           if (_error != null) ...[
                             const SizedBox(height: 12),
                             Text(
-                              context.tr(_error!),
+                              context.tr(_error!,
+                                  fallback: context.l10n
+                                      .yourRequestCouldNotBeConfirmedTryAgain),
                               style: const TextStyle(color: Colors.red),
                             ),
                           ],

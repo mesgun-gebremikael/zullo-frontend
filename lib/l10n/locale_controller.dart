@@ -44,6 +44,15 @@ class LocaleController extends ChangeNotifier {
 
   bool get loaded => _loaded;
 
+  /// Same precedence as MaterialApp: explicit app choice, phone, then English.
+  String get notificationCode => _locale == null ? 'system' : resolvedCode;
+
+  String get resolvedCode => LocaleCatalog.code(LocaleCatalog.resolve(
+      _locale == null
+          ? WidgetsBinding.instance.platformDispatcher.locales
+          : [_locale!],
+      LocaleCatalog.supported));
+
   Future<void> select(Locale? value) async {
     if (value != null &&
         !LocaleCatalog.ready.contains(LocaleCatalog.code(value))) {

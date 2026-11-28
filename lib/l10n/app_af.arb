@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Jou wagwoord moet minstens 8 karakters bevat.",
   "man": "Man",
   "maximumDistanceValue0Km": "Maksimum afstand · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Met ZULLO Premium kan jy mense sien wat van jou hou. Jou Superlikes verskyn hier selfs sonder Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Met ZULLO Premium kan jy mense sien wat van jou hou. Superlikes wat jy ontvang, verskyn hier selfs sonder Premium.",
   "messages": "Boodskappe",
   "yourMessageCouldNotBeConfirmedTryAgain": "Jou boodskap kon nie bevestig word nie. Probeer weer.",
   "myLifestyle": "My leefstyl",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Dateer my ligging op",
   "updateWhileIUseTheApp": "Dateer op terwyl ek die program gebruik",
   "refreshBalance": "Verfris saldo",
-  "yourUploadHasEndedSelectThePhotoAgain": "Jou oplaai het geëindig. Kies die foto weer.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Jou oplaaisessie het verval. Kies die foto weer.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Jou oplaai kon nie bevestig word nie. Probeer weer.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Jou oplaai kon nie bevestig word nie. Gaan jou verbinding na en probeer weer.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Ontdek meer moontlikhede. Om pasmaats te vind en te gesels bly gratis.",
@@ -480,7 +480,7 @@
   "couldNotReport": "Kon nie rapporteer nie: {value0}",
   "couldNotSend": "Kon nie stuur nie: {value0}",
   "delivered": "Afgelewer",
-  "likeSent": "Like gestuur.",
+  "likeSent": "Hou-van gestuur.",
   "signInAgain": "Meld weer aan",
   "failed": "Misluk",
   "newMatches": "Nuwe pasmaats",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Hierdie aankoop is nog nie volledig bevestig nie. Nuwe aankope is geblokkeer om ’n dubbele heffing te voorkom. Gaan die aankoop in die App Store of Google Play na.",
   "chooseShorterPassword": "Kies 'n korter wagwoord.",
   "notificationSettingsTitle": "Kennisgewings",
-  "notificationSettingsDescription": "Bestuur kennisgewings in jou foon se instellings."
+  "notificationSettingsDescription": "Bestuur kennisgewings in jou foon se instellings.",
+  "noSuperlikesRemaining": "Jy het geen Superlikes oor nie.",
+  "superlikeSent": "Superlike gestuur ⭐",
+  "incorrectAccountPassword": "Die wagwoord is verkeerd. Jou rekening is nie verander nie.",
+  "verificationEmailBody": "Jou ZULLO-verifikasiekode is {value0}.\n\nDit verval oor 15 minute. Moet nooit hierdie kode met iemand deel nie.\nAs jy nie ’n ZULLO-rekening aangevra het nie, ignoreer hierdie e-pos."
 }

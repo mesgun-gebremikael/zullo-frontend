@@ -663,7 +663,10 @@ class _PremiumPageState extends State<PremiumPage> with WidgetsBindingObserver {
                 if (_error != null)
                   Padding(
                       padding: const EdgeInsets.all(12),
-                      child: Text(context.tr(_error!),
+                      child: Text(
+                          context.tr(_error!,
+                              fallback: context
+                                  .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                           style: TextStyle(
                               color: Theme.of(context).colorScheme.error))),
               ]),

@@ -1165,7 +1165,7 @@
       }
     }
   },
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "With ZULLO Premium, you can see people who have liked you. Your Superlikes appear here even without Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "With ZULLO Premium, you can see people who have liked you. Superlikes you receive appear here even without Premium.",
   "@withZulloPremiumYouCanSeePeopleWhoHaveLiked": {
     "description": "ZULLO interface text. Source: Med ZULLO Premium kan du se personer som har gillat dig. Dina Superlikes visas här även utan Premium."
   },
@@ -1605,7 +1605,7 @@
   "@refreshBalance": {
     "description": "ZULLO interface text. Source: Uppdatera saldo"
   },
-  "yourUploadHasEndedSelectThePhotoAgain": "Your upload has ended. Select the photo again.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Your upload session has expired. Select the photo again.",
   "@yourUploadHasEndedSelectThePhotoAgain": {
     "description": "ZULLO interface text. Source: Uppladdningen har avslutats. Välj bilden igen."
   },
@@ -2373,5 +2373,26 @@
   "notificationSettingsDescription": "Manage notifications in your phone settings.",
   "@notificationSettingsDescription": {
     "description": "Settings entry opening the operating system app notification/settings page. No in-app notification category preferences."
+  },
+  "noSuperlikesRemaining": "You have no Superlikes left.",
+  "superlikeSent": "Superlike sent ⭐",
+  "incorrectAccountPassword": "The password is incorrect. Your account has not been changed.",
+  "@noSuperlikesRemaining": {
+    "description": "Wallet exhaustion feedback. Do not imply the request was sent."
+  },
+  "@superlikeSent": {
+    "description": "Confirmed successful Superlike feedback. Keep the star emoji."
+  },
+  "@incorrectAccountPassword": {
+    "description": "Wrong password for an authenticated account action. No account change occurred; do not claim the user needs to log in again."
+  },
+  "verificationEmailBody": "Your ZULLO verification code is {value0}.\n\nIt expires in 15 minutes. Never share this code.\nIf you did not request a ZULLO account, ignore this email.",
+  "@verificationEmailBody": {
+    "description": "Privacy-safe verification email. Code expires after 15 minutes. Do not change its duration or sharing warning.",
+    "placeholders": {
+      "value0": {
+        "type": "String"
+      }
+    }
   }
 }

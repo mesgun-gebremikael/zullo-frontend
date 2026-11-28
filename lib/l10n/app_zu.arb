@@ -281,7 +281,7 @@
   "yourPasswordNeedsAtLeastCharacters": "Iphasiwedi yakho idinga okungenani izinhlamvu ezi-8.",
   "man": "Owesilisa",
   "maximumDistanceValue0Km": "Ibanga eliphezulu · {value0} km",
-  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Nge-ZULLO Premium ungabona abantu abakuthandile. Ama-Superlike akho avela lapha ngisho ungenayo i-Premium.",
+  "withZulloPremiumYouCanSeePeopleWhoHaveLiked": "Nge-ZULLO Premium ungabona abantu abakuthandile. Ama-Superlike owatholayo avela lapha ngisho ungenayo i-Premium.",
   "messages": "Imilayezo",
   "yourMessageCouldNotBeConfirmedTryAgain": "Umlayezo wakho awuqinisekiswanga. Zama futhi.",
   "myLifestyle": "Indlela engiphila ngayo",
@@ -305,7 +305,7 @@
   "networkErrorValue0": "Iphutha lenethiwekhi: {value0}",
   "somethingSerious": "Okuthile okuqotho",
   "unlimitedLikes": "Ukuthanda okungenamkhawulo",
-  "often": "Njalo",
+  "often": "Kaningi",
   "ifThereAreNoMoreProfilesMatchingYourPreferencesWe": "Uma engasekho amaphrofayela afanelana nezinketho zakho, singabonisa abantu abaphuma eminyakeni oyikhethile ngeminyaka engafika kwemi-5. Bonke baneminyaka engu-18 noma ngaphezulu.",
   "ifYourUsualFiltersShowNoProfilesWeCanSearch": "Uma izihlungi zakho ezivamile zingabonisi maphrofayela, singasesha endaweni ebanzi kancane eduze.",
   "aboutMe": "Ngami",
@@ -384,7 +384,7 @@
   "updateMyLocation": "Vuselela indawo yami",
   "updateWhileIUseTheApp": "Vuselela ngenkathi ngisebenzisa uhlelo",
   "refreshBalance": "Vuselela ibhalansi",
-  "yourUploadHasEndedSelectThePhotoAgain": "Ukulayisha kwakho kuphelile. Khetha isithombe futhi.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Isikhathi sokulayisha isithombe sesiphelile. Khetha isithombe futhi.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Ukulayisha kwakho akuqinisekiswanga. Zama futhi.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Ukulayisha kwakho akuqinisekiswanga. Hlola ukuxhumana kwakho bese uzama futhi.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Thola amathuba engeziwe. Ukuthandana nokuxoxa kuhlala kumahhala.",
@@ -546,5 +546,9 @@
   "premiumUncertainCheckout": "Lokhu kuthenga akukakaqinisekiswa ngokuphelele. Ukuthenga okusha kuvinjiwe ukuze ugweme ukukhokhiswa kabili. Hlola lokhu kuthenga ku-App Store noma ku-Google Play.",
   "chooseShorterPassword": "Khetha iphasiwedi emfushane.",
   "notificationSettingsTitle": "Izaziso",
-  "notificationSettingsDescription": "Phatha izaziso kuzilungiselelo zefoni yakho."
+  "notificationSettingsDescription": "Phatha izaziso kuzilungiselelo zefoni yakho.",
+  "noSuperlikesRemaining": "Awusenawo ama-Superlike.",
+  "superlikeSent": "I-Superlike ithunyelwe ⭐",
+  "incorrectAccountPassword": "Iphasiwedi ayilungile. I-akhawunti yakho ayishintshiwe.",
+  "verificationEmailBody": "Ikhodi yakho yokuqinisekisa ye-ZULLO ngu-{value0}.\n\nIphelelwa yisikhathi ngemva kwemizuzu engu-15. Ungalokothi wabelane ngale khodi nomunye umuntu.\nUma ungazange ucele i-akhawunti ye-ZULLO, ungayinaki le imeyili."
 }

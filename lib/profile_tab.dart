@@ -291,7 +291,10 @@ class _ProfileTabState extends State<ProfileTab> {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text(context.tr(_error!),
+                      Text(
+                          context.tr(_error!,
+                              fallback: context
+                                  .l10n.yourRequestCouldNotBeConfirmedTryAgain),
                           style: const TextStyle(color: Color(0xFF22262E))),
                       const SizedBox(height: 16),
                       FilledButton(

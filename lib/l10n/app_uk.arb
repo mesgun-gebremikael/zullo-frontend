@@ -384,7 +384,7 @@
   "updateMyLocation": "Оновити моє місцеперебування",
   "updateWhileIUseTheApp": "Оновлювати під час використання застосунку",
   "refreshBalance": "Оновити баланс",
-  "yourUploadHasEndedSelectThePhotoAgain": "Завантаження завершилося. Виберіть фото знову.",
+  "yourUploadHasEndedSelectThePhotoAgain": "Час на завантаження фото минув. Виберіть фото знову.",
   "yourUploadCouldNotBeConfirmedTryAgain": "Не вдалося підтвердити завантаження. Спробуйте ще раз.",
   "yourUploadCouldNotBeConfirmedCheckYourConnectionAnd": "Не вдалося підтвердити завантаження. Перевірте з’єднання та спробуйте ще раз.",
   "discoverMorePossibilitiesMatchingAndChattingStayFree": "Відкрийте більше можливостей. Пари та спілкування залишаються безкоштовними.",
@@ -544,7 +544,11 @@
   "invalidLoginCredentials": "Неправильна адреса електронної пошти або пароль.",
   "newMessageNotification": "У вас нове повідомлення.",
   "premiumUncertainCheckout": "Повного підтвердження цієї покупки ще немає. Нові покупки заблоковано, щоб уникнути повторного списання коштів. Перевірте покупку в App Store або Google Play.",
-  "chooseShorterPassword": "Вибери коротший пароль.",
+  "chooseShorterPassword": "Виберіть коротший пароль.",
   "notificationSettingsTitle": "Сповіщення",
-  "notificationSettingsDescription": "Керуй сповіщеннями в налаштуваннях телефону."
+  "notificationSettingsDescription": "Керуйте сповіщеннями в налаштуваннях телефона.",
+  "noSuperlikesRemaining": "У вас не залишилося Superlike.",
+  "superlikeSent": "Superlike надіслано ⭐",
+  "incorrectAccountPassword": "Неправильний пароль. Ваш обліковий запис не змінено.",
+  "verificationEmailBody": "Ваш код підтвердження ZULLO: {value0}.\n\nВін дійсний протягом 15 хвилин. Нікому не повідомляйте цей код.\nЯкщо ви не запитували створення облікового запису ZULLO, проігноруйте цей лист."
 }
