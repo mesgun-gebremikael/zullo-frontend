@@ -271,17 +271,17 @@ class RevenueCatBilling implements NativeBilling {
     var nativeInvoked = false;
     try {
       return await _operations.run(() async {
-        final params = PurchaseParams.package(offer.handle as Package);
+        final package = offer.handle as Package;
+        final params = PurchaseParams.package(package);
         nativeInvoked = true;
         final result = await Purchases.purchase(params);
-        return StorePurchase(
-            defaultTargetPlatform == TargetPlatform.iOS
+        return checkoutReceipt(result.storeTransaction,
+            store: defaultTargetPlatform == TargetPlatform.iOS
                 ? 'app_store'
                 : 'play_store',
-            result.storeTransaction.transactionIdentifier,
-            offer.id,
-            purchaseDate:
-                DateTime.tryParse(result.storeTransaction.purchaseDate));
+            expectedProduct: offer.id,
+            nativeProduct: package.storeProduct.identifier,
+            subscriptionPeriod: package.storeProduct.subscriptionPeriod);
       },
           prepare: () => _prepare(userId),
           // The paywall persists this receipt to the original account's guard
@@ -293,6 +293,28 @@ class RevenueCatBilling implements NativeBilling {
       }
       rethrow;
     }
+  }
+
+  /// Bind a successful native callback to the selected package before it may
+  /// be attached to a local attempt. Provider verification remains authoritative;
+  /// this check neither recovers receiptless attempts nor proves a base-plan
+  /// period that the native transaction does not expose.
+  static StorePurchase checkoutReceipt(StoreTransaction transaction,
+      {required String store,
+      required String expectedProduct,
+      required String nativeProduct,
+      String? subscriptionPeriod}) {
+    if (!const {'app_store', 'play_store'}.contains(store) ||
+        transaction.transactionIdentifier.trim().isEmpty ||
+        (transaction.productIdentifier != nativeProduct &&
+            transaction.productIdentifier != nativeProduct.split(':').first) ||
+        canonicalProduct(transaction.productIdentifier, subscriptionPeriod) !=
+            expectedProduct) {
+      throw StateError('The store result does not identify this checkout');
+    }
+    return StorePurchase(
+        store, transaction.transactionIdentifier, expectedProduct,
+        purchaseDate: DateTime.tryParse(transaction.purchaseDate));
   }
 
   @override

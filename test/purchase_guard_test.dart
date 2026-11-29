@@ -351,6 +351,34 @@ void main() {
         isNotNull);
     await tester.pumpWidget(const SizedBox());
   });
+  testWidgets('mismatched native callback keeps uncertain checkout blocked',
+      (tester) async {
+    final commerce = _Commerce();
+    final store = _Store()
+      ..duringPurchase = () async {
+        RevenueCatBilling.checkoutReceipt(
+            const StoreTransaction('wrong-product-receipt', 'zullo_boost_1',
+                '2026-11-29T12:00:00Z'),
+            store: 'app_store',
+            expectedProduct: 'zullo_superlikes_5',
+            nativeProduct: 'zullo_superlikes_5');
+      };
+    await open(tester, commerce, store);
+    await tester.ensureVisible(find.text('Köp'));
+    await real(tester, () => tester.tap(find.text('Köp')));
+    final pending =
+        await tester.runAsync(() => PendingPurchaseStorage().read('owner'));
+    expect(store.buys, 1);
+    expect(pending, isNotNull);
+    expect(pending!.receipt, isNull);
+    expect(commerce.checks, 0);
+    expect(
+        tester
+            .widget<FilledButton>(find.widgetWithText(FilledButton, 'Köp'))
+            .onPressed,
+        isNull);
+    await tester.pumpWidget(const SizedBox());
+  });
   testWidgets('definite store cancellation releases the checkout guard',
       (tester) async {
     final store = _Store()
