@@ -48,14 +48,30 @@ class PendingStorePurchase {
         'attemptId': attemptId,
         'receipt': receipt?.toJson()
       };
-  factory PendingStorePurchase.fromJson(Map<String, dynamic> json) =>
-      PendingStorePurchase(json['productId'] as String,
-          DateTime.parse(json['startedAt'] as String),
-          attemptId: _readAttemptId(json['attemptId']),
-          receipt: json['receipt'] is Map
-              ? StorePurchase.fromJson(
-                  Map<String, dynamic>.from(json['receipt']))
-              : null);
+  factory PendingStorePurchase.fromJson(Map<String, dynamic> json) {
+    final value = PendingStorePurchase(json['productId'] as String,
+        DateTime.parse(json['startedAt'] as String),
+        attemptId: _readAttemptId(json['attemptId']),
+        receipt: json['receipt'] is Map
+            ? StorePurchase.fromJson(Map<String, dynamic>.from(json['receipt']))
+            : null);
+    _validate(value);
+    return value;
+  }
+
+  static void _validate(PendingStorePurchase value) {
+    final receipt = value.receipt;
+    if (value.productId.trim().isEmpty ||
+        (receipt != null &&
+            (receipt.productId != value.productId ||
+                receipt.transactionId.trim().isEmpty ||
+                !const {'app_store', 'play_store'}.contains(receipt.store) ||
+                !const {'store', 'revenuecat'}
+                    .contains(receipt.identifierKind)))) {
+      throw const FormatException('Inconsistent saved checkout identity');
+    }
+  }
+
   static String? _readAttemptId(Object? value) {
     // Older installed versions stored only product/time. Keep their guard.
     if (value == null) return null;
@@ -124,6 +140,7 @@ class PendingPurchaseStorage {
       });
 
   Future<void> save(String user, PendingStorePurchase value) async {
+    PendingStorePurchase._validate(value);
     if (!await (await SharedPreferences.getInstance())
         .setString(_key(user), jsonEncode(value.toJson()))) {
       throw StateError('Pending checkout could not be saved');

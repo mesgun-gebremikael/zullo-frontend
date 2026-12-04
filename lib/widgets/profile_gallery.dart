@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../l10n/localization.dart';
 import '../services/profile_images.dart';
 
 /// Both touch gestures and explicit controls work on phones and emulators.
@@ -138,7 +139,7 @@ class _ProfileGalleryState extends State<ProfileGallery> {
   Widget _button(IconData icon, String label, int delta) => Padding(
       padding: const EdgeInsets.all(8),
       child: IconButton(
-          tooltip: label,
+          tooltip: context.tr(label),
           onPressed: () => _move(delta),
           style: IconButton.styleFrom(
               backgroundColor: Colors.black38,
