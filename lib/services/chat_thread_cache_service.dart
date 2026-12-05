@@ -35,6 +35,10 @@ class ChatThreadCacheService {
 
   static void clearThread(String userId) {
     _threads.remove(userId);
+    // A block/rematch invalidates in-flight history as well as saved history.
+    // Existing callers retain their old Future and relation guards; a newly
+    // authorized caller must start a fresh request instead of joining it.
+    _pending.remove(userId);
   }
 
   static void clearAll() {
