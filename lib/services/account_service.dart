@@ -26,7 +26,7 @@ class AccountService {
   Future<Map<String, dynamic>> _request(String method, String path,
       [Object? body]) async {
     AccountSession.check(_generation);
-    final token = await _storage.getToken();
+    final token = await _storage.getToken().timeout(const Duration(seconds: 5));
     AccountSession.check(_generation);
     final request =
         http.Request(method, Uri.parse('${ApiConfig.baseUrl}/me/account$path'));

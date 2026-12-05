@@ -34,14 +34,17 @@ class KnownPurchaseRecovery {
 
   Future<void> _recover() async {
     try {
-      final owner = await _authStorage.getUserId();
+      final owner =
+          await _authStorage.getUserId().timeout(const Duration(seconds: 5));
       if (!_active || owner == null || owner.isEmpty) return;
-      final pending = await _purchaseStorage.read(owner);
+      final pending = await _purchaseStorage
+          .read(owner)
+          .timeout(const Duration(seconds: 5));
       if (!_active || pending?.receipt == null) return;
       // A crash can occur after saving the exact receipt but before synchronizing
       // the provider. This grants only server-verified rights to the signed-in
       // owner; clearing a guard still requires Premium's exact receipt proof.
-      await _commerce.sync();
+      await _commerce.sync().timeout(const Duration(seconds: 30));
       if (_active) CommerceEvents.refreshDiscovery();
     } catch (_) {
       // Offline/corrupt storage/provider failure retains the existing guard.

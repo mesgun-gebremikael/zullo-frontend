@@ -27,6 +27,7 @@ class MessagePage {
 
 class MessagesService {
   final String baseApiUrl;
+  final int _generation = AccountSession.generation;
   final AuthStorage _storage;
 
   static final http.Client _sharedTransport = http.Client();
@@ -39,10 +40,19 @@ class MessagesService {
     return SessionHttpClient(client, generation: () => generation);
   }
 
+  Future<String?> _token() async {
+    AccountSession.check(_generation);
+    // A native secure-storage operation may never return. Bound it separately
+    // from HTTP so a send/read does not keep its UI single-flight guard forever.
+    final token = await _storage.getToken().timeout(const Duration(seconds: 5));
+    AccountSession.check(_generation);
+    return token;
+  }
+
   Future<MessagePage> getThreadPage(String peer,
       {String? before, String? after, int take = 50}) async {
     final revision = RelationChanges.versionFor(peer);
-    final token = await _storage.getToken();
+    final token = await _token();
     final response = await _client.get(
       Uri.parse('$baseApiUrl/messages/thread-page').replace(queryParameters: {
         'otherUserId': peer,
@@ -76,10 +86,15 @@ class MessagesService {
   }
 
   // ✅ använd i ChatPage för att veta vem "jag" är
-  Future<String?> getMeUserId() => _storage.getUserId();
+  Future<String?> getMeUserId() async {
+    AccountSession.check(_generation);
+    final user = await _storage.getUserId().timeout(const Duration(seconds: 5));
+    AccountSession.check(_generation);
+    return user;
+  }
 
   Future<List<dynamic>> getThread(String otherUserId) async {
-    final token = await _storage.getToken();
+    final token = await _token();
 
     final uri = Uri.parse('$baseApiUrl/messages/thread')
         .replace(queryParameters: {'otherUserId': otherUserId});
@@ -90,7 +105,7 @@ class MessagesService {
         'Content-Type': 'application/json',
         if (token != null) 'Authorization': 'Bearer $token',
       },
-    );
+    ).timeout(const Duration(seconds: 15));
 
     if (res.statusCode == 200) {
       final decoded = jsonDecode(res.body);
@@ -105,7 +120,7 @@ class MessagesService {
     required String text,
     required String clientMessageId,
   }) async {
-    final token = await _storage.getToken();
+    final token = await _token();
 
     final res = await _client
         .post(
@@ -140,7 +155,7 @@ class MessagesService {
   }
 
   Future<void> markRead(String otherUserId) async {
-    final token = await _storage.getToken();
+    final token = await _token();
 
     final uri = Uri.parse('$baseApiUrl/messages/mark-read')
         .replace(queryParameters: {'otherUserId': otherUserId});
@@ -151,7 +166,7 @@ class MessagesService {
         'Content-Type': 'application/json',
         if (token != null) 'Authorization': 'Bearer $token',
       },
-    );
+    ).timeout(const Duration(seconds: 15));
 
     if (res.statusCode != 200) {
       throw Exception('markRead failed: ${res.statusCode} ${res.body}');
