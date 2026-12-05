@@ -1100,7 +1100,10 @@ class _ChatPageState extends State<ChatPage> with WidgetsBindingObserver {
           children: [
             Expanded(
               child: _error != null
-                  ? Center(child: Text(context.tr(_error!)))
+                  ? Center(
+                      child: Text(context.tr(_error!,
+                          fallback: context
+                              .l10n.yourRequestCouldNotBeConfirmedTryAgain)))
                   : Stack(
                       children: [
                         RefreshIndicator(

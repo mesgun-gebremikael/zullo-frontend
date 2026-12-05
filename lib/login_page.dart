@@ -1,3 +1,5 @@
+import 'models/email_address_validation.dart';
+import 'email_verification_page.dart';
 import 'l10n/localization.dart';
 import 'package:flutter/material.dart';
 import 'services/auth_service.dart';
@@ -40,6 +42,13 @@ class _LoginPageState extends State<LoginPage> {
               builder: (_) =>
                   SplashPage(authService: _auth, startupDelay: Duration.zero)),
           (_) => false);
+    } on EmailVerificationRequired catch (pending) {
+      if (!mounted) return;
+      await Navigator.push(
+          context,
+          MaterialPageRoute(
+              builder: (_) => EmailVerificationPage(
+                  challenge: pending.challenge, authService: _auth)));
     } catch (failure) {
       if (mounted) {
         setState(() => _error = failure is AuthRequestException ||
@@ -91,7 +100,8 @@ class _LoginPageState extends State<LoginPage> {
                                     decoration: InputDecoration(
                                         labelText: context.l10n.emailAddress),
                                     validator: (value) => value == null ||
-                                            !value.trim().contains('@')
+                                            !EmailAddressValidation.isValid(
+                                                value)
                                         ? 'Ange din e-postadress.'
                                         : null),
                                 const SizedBox(height: 18),
@@ -122,7 +132,10 @@ class _LoginPageState extends State<LoginPage> {
                                 if (_error != null)
                                   Padding(
                                       padding: const EdgeInsets.only(top: 16),
-                                      child: Text(context.tr(_error!),
+                                      child: Text(
+                                          context.tr(_error!,
+                                              fallback: context.l10n
+                                                  .yourRequestCouldNotBeConfirmedTryAgain),
                                           style: const TextStyle(
                                               color: Color(0xFFB42318)))),
                                 const SizedBox(height: 24),

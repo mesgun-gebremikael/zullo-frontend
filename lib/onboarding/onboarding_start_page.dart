@@ -113,7 +113,7 @@ class _OnboardingStartPageState extends State<OnboardingStartPage> {
   @override
   Widget build(BuildContext context) {
     if (loading) {
-      return  Scaffold(
+      return Scaffold(
           body: Center(
               child: Column(mainAxisSize: MainAxisSize.min, children: [
         CircularProgressIndicator(),
@@ -130,8 +130,11 @@ class _OnboardingStartPageState extends State<OnboardingStartPage> {
                       child: Column(mainAxisSize: MainAxisSize.min, children: [
                         Text(
                             error is DraftException
-                                ? context.tr((error as DraftException).message)
-                                : context.l10n.yourUnfinishedProfileCouldNotBeLoadedYourSavedAnswers,
+                                ? context.tr((error as DraftException).message,
+                                    fallback: context.l10n
+                                        .yourRequestCouldNotBeConfirmedTryAgain)
+                                : context.l10n
+                                    .yourUnfinishedProfileCouldNotBeLoadedYourSavedAnswers,
                             textAlign: TextAlign.center),
                         const SizedBox(height: 16),
                         FilledButton(

@@ -11,10 +11,14 @@ class LocalizedNotificationChannel extends StatefulWidget {
     super.key,
     required this.child,
     required this.onChange,
+    this.onLocaleChanged,
+    this.notificationLocale,
   });
 
   final Widget child;
+  final String? notificationLocale;
   final Future<void> Function(String name, String description) onChange;
+  final Future<void> Function(String locale)? onLocaleChanged;
 
   @override
   State<LocalizedNotificationChannel> createState() =>
@@ -25,12 +29,28 @@ class _LocalizedNotificationChannelState
     extends State<LocalizedNotificationChannel> {
   String? _lastLocale;
   int _revision = 0;
+  String? _lastNotificationLocale;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    _schedule();
+  }
+
+  @override
+  void didUpdateWidget(LocalizedNotificationChannel oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.notificationLocale != widget.notificationLocale) _schedule();
+  }
+
+  void _schedule() {
     final strings = AppLocalizations.of(context);
-    if (strings.localeName == _lastLocale) return;
+    final locale = widget.notificationLocale ?? strings.localeName;
+    if (strings.localeName == _lastLocale &&
+        locale == _lastNotificationLocale) {
+      return;
+    }
+    _lastNotificationLocale = locale;
     _lastLocale = strings.localeName;
     final revision = ++_revision;
     final name = strings.messages;
@@ -39,7 +59,19 @@ class _LocalizedNotificationChannelState
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted || revision != _revision) return;
       unawaited(_update(name, description));
+      final sync = widget.onLocaleChanged;
+      if (sync != null) unawaited(_syncLanguage(sync, locale));
     });
+  }
+
+  Future<void> _syncLanguage(
+      Future<void> Function(String) sync, String locale) async {
+    try {
+      await sync(locale);
+    } catch (_) {
+      // Resume/token registration retries; never block rendering or expose details.
+      debugPrint('Notification language could not be synchronized.');
+    }
   }
 
   Future<void> _update(String name, String description) async {

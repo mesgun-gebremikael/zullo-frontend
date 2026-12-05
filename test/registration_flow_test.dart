@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'package:zullo_app/l10n/locale_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -16,6 +17,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     FlutterSecureStorage.setMockInitialValues({});
     await AuthStorage().clearAuth();
+    await LocaleController.instance.load();
   });
 
   for (final register in [true, false]) {
@@ -30,7 +32,12 @@ void main() {
             paths.add(request.url.path);
             if (request.url.path == '/me/device-token') {
               expect(request.headers['Authorization'], 'Bearer new-token');
-              expect(jsonDecode(request.body), {'token': 'device-token'});
+              final registration =
+                  jsonDecode(request.body) as Map<String, dynamic>;
+              expect(registration['token'], 'device-token');
+              expect(registration['installationId'],
+                  matches(RegExp(r'^[0-9a-f-]{36}$')));
+              expect(registration['version'], greaterThan(0));
               savedPush.complete();
               return http.Response('{}', 200);
             }
@@ -88,6 +95,7 @@ void main() {
         expect(jsonDecode(request.body), {
           'email': 'new@example.test',
           'password': 'password123',
+          'locale': 'en',
         });
         return http.Response('{"token":"new-token","userId":"new-user"}', 200);
       }),
@@ -116,6 +124,7 @@ void main() {
     await tester.ensureVisible(button);
     await tester.tap(button);
     await tester.tap(button);
+    await tester.runAsync(() async => Future<void>.delayed(Duration.zero));
     await tester.pump();
     expect(calls, 1);
     expect(find.text('Skapar ditt konto…'), findsOneWidget);

@@ -1,4 +1,5 @@
 import 'widgets/profile_gallery.dart';
+import 'l10n/localization.dart';
 import 'theme/zullo_palette.dart';
 import 'widgets/profile_story.dart';
 import 'dart:async';
@@ -21,10 +22,16 @@ class _ProfilePageState extends State<ProfilePage> {
   bool _hidden = false;
   final _generation = AccountSession.generation;
   StreamSubscription<String>? _relationChanges;
+  StreamSubscription<int>? _sessionChanges;
 
   @override
   void initState() {
     super.initState();
+    // A profile route can remain mounted above the tab navigator. Invalidate
+    // its photos and authored details immediately when its account ends.
+    _sessionChanges = AccountSession.changes.listen((_) {
+      if (mounted) setState(() {});
+    });
     _relationChanges = RelationChanges.stream.listen((other) {
       if (!mounted ||
           _hidden ||
@@ -51,6 +58,7 @@ class _ProfilePageState extends State<ProfilePage> {
   @override
   void dispose() {
     _relationChanges?.cancel();
+    _sessionChanges?.cancel();
     super.dispose();
   }
 
@@ -97,7 +105,8 @@ class _ProfilePageState extends State<ProfilePage> {
                           [
                             p.livePlace,
                             if (p.distanceKm > 0)
-                              "${p.distanceKm.round()} km bort"
+                              context.l10n
+                                  .value0Km(p.distanceKm.round().toString())
                           ].where((s) => s.trim().isNotEmpty).join(" · "),
                           style: TextStyle(
                             fontSize: 14,

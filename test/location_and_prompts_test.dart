@@ -1,3 +1,4 @@
+import 'package:zullo_app/l10n/localization.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -45,7 +46,8 @@ class FakePlace extends DeviceLocationService {
   Future<DevicePlace?> locate({required bool requestPermission}) async {
     requests.add(requestPermission);
     if (denied) {
-      throw const LocationFailure('Tillåt plats i telefonens inställningar.');
+      throw const LocationFailure(
+          'Tillåt platsåtkomst när appen används i telefonens inställningar.');
     }
     return pending?.future ??
         const DevicePlace(40.4168, -3.7038, 'Madrid, Spanien');
@@ -102,13 +104,14 @@ void main() {
         home:
             DiscoveryLocationPage(authService: auth, locationService: place)));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Uppdatera min plats'));
+    await tester.tap(find.text('Använd min plats'));
     await tester.pumpAndSettle();
-    expect(
-        find.text('Tillåt plats i telefonens inställningar.'), findsOneWidget);
+    final strings = tester.element(find.byType(DiscoveryLocationPage)).l10n;
+    expect(find.text(strings.allowLocationAccessWhileUsingTheAppInYourPhone),
+        findsOneWidget);
     expect(auth.writes, isEmpty);
     place.denied = false;
-    await tester.tap(find.text('Uppdatera min plats'));
+    await tester.tap(find.text('Använd min plats'));
     await tester.pumpAndSettle();
     expect(find.text('Madrid, Spanien'), findsOneWidget);
     expect(auth.writes.single['automaticLocation'], isTrue);

@@ -89,7 +89,7 @@ class OnboardingDraftService {
   }
   Future<Map<String, String>> _headers() async {
     AccountSession.check(generation);
-    final token = await storage.getToken();
+    final token = await storage.getToken().timeout(const Duration(seconds: 5));
     AccountSession.check(generation);
     if (token == null || token.isEmpty) {
       throw const DraftException('Logga in igen.');
@@ -131,13 +131,14 @@ class OnboardingDraftService {
   }
 
   Future<DraftSnapshot> save(
-          int revision, int step, Map<String, dynamic> data) async =>
-      _parse(await _client
-          .put(_url,
-              headers: await _headers(),
-              body: jsonEncode(
-                  {'revision': revision, 'step': step, 'data': data}))
-          .timeout(const Duration(seconds: 20)));
+      int revision, int step, Map<String, dynamic> data) async {
+    // Capture this revision before awaiting native authentication storage.
+    final body = jsonEncode({'revision': revision, 'step': step, 'data': data});
+    return _parse(await _client
+        .put(_url, headers: await _headers(), body: body)
+        .timeout(const Duration(seconds: 20)));
+  }
+
   void close() {
     if (_ownsTransport) _client.close();
   }
