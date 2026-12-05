@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'models/conversation_prompt.dart';
 import 'l10n/localization.dart';
 import 'models/profile_choices.dart';
@@ -32,6 +33,8 @@ class EditProfilePage extends StatefulWidget {
 
 class _EditProfilePageState extends State<EditProfilePage> {
   final int _photoGeneration = AccountSession.generation;
+  StreamSubscription<int>? _sessionChanges;
+  bool get _active => mounted && AccountSession.isCurrent(_photoGeneration);
   late final AuthService _authService = widget.authService ?? AuthService();
   SwipeProfile? _cachedPreviewProfile;
   final _displayName = TextEditingController();
@@ -82,12 +85,16 @@ class _EditProfilePageState extends State<EditProfilePage> {
   @override
   void initState() {
     super.initState();
+    _sessionChanges = AccountSession.changes.listen((_) {
+      if (mounted) setState(() {});
+    });
     _isPreviewMode = widget.startInPreviewMode;
     _loadMyProfile();
   }
 
   @override
   void dispose() {
+    _sessionChanges?.cancel();
     _displayName.dispose();
     _age.dispose();
     _gender.dispose();
@@ -102,6 +109,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
   }
 
   Future<void> _loadMyProfile() async {
+    if (!_active) return;
     setState(() {
       _isLoading = true;
       _error = null;
@@ -109,7 +117,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
 
     try {
       final profile = await _authService.getMyProfile();
-      if (!mounted) return;
+      if (!_active) return;
 
       _displayName.text = (profile["displayName"] ?? "").toString();
       _age.text = (profile["age"] ?? "").toString();
@@ -152,13 +160,13 @@ class _EditProfilePageState extends State<EditProfilePage> {
       _livePlace.text = (profile["livePlace"] ?? "").toString();
       _originPlace.text = (profile["originPlace"] ?? "").toString();
 
-      if (!mounted) return;
+      if (!_active) return;
 
       setState(() {
         _isLoading = false;
       });
     } catch (_) {
-      if (!mounted) return;
+      if (!_active) return;
 
       setState(() {
         _error = "Kunde inte kontrollera profilen. Försök igen.";
@@ -299,7 +307,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
         livePlace: _livePlace.text,
         originPlace: _originPlace.text,
       );
-      if (!mounted) return;
+      if (!mounted || !_active) return;
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(context.l10n.profileSaved)),
@@ -307,14 +315,14 @@ class _EditProfilePageState extends State<EditProfilePage> {
 
       Navigator.pop(context, true);
     } catch (_) {
-      if (!mounted) return;
+      if (!_active) return;
 
       setState(() {
         _error =
             "Kunde inte bekräfta att profilen sparades. Dina val finns kvar. Försök igen.";
       });
     } finally {
-      if (mounted) {
+      if (_active) {
         setState(() {
           _isSaving = false;
         });
@@ -1461,6 +1469,9 @@ class _EditProfilePageState extends State<EditProfilePage> {
 
   @override
   Widget build(BuildContext context) {
+    if (!AccountSession.isCurrent(_photoGeneration)) {
+      return const Scaffold(backgroundColor: ZulloPalette.canvas);
+    }
     return Scaffold(
       backgroundColor: ZulloPalette.canvas,
       appBar: AppBar(

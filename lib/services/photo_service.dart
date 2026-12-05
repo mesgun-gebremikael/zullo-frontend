@@ -43,7 +43,15 @@ class PhotoService {
 
   Future<Map<String, String>> _headers() async {
     AccountSession.check(_generation);
-    final token = await _storage.getToken();
+    String? token;
+    try {
+      token = await _storage.getToken().timeout(const Duration(seconds: 5));
+    } on TimeoutException {
+      // A token timeout is not an upload attempt. Do not enter the HTTP retry
+      // loop or start a late request after the user's storage wait expired.
+      throw const PhotoUploadException(
+          'Uppladdningen kunde inte bekräftas. Försök igen.');
+    }
     AccountSession.check(_generation);
     if (token == null) {
       throw const PhotoUploadException(

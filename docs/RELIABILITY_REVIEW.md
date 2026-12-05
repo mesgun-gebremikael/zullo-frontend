@@ -21,3 +21,9 @@ Fake-clock tests reproduce stalled reads and late completions without wall-clock
 Backend image-provider response streaming and cancellation are documented separately in the companion backend review.
 
 Final local verification:536 full Flutter tests and358 backend Release tests passed; analyzer clean. No backend tests skipped/compiler warnings. New native/build CI must be checked on the uploaded revisions.
+
+## Photo/editor and draft follow-up
+
+Photo authentication reads have the same separate5second deadline; this failure is a typed PhotoUploadException and cannot enter the HTTP-timeout upload retry loop or start a late upload. The profile editor immediately blanks old account fields on session change and ignores stale load/save completions, including navigation after save. The draft service bounds authentication waits and serializes the revision/step/answer payload before waiting for credentials, preserving nested snapshot identity. The controller's existing local-draft and revision safeguards remain.
+
+39 photo/editor/profile tests and18 draft/resume tests passed, including5 new photo/editor regressions and3 draft deadline/snapshot regressions. Final full suite and exact-revision native CI are tracked in the review report/PR; do not infer latest success from previousgreen builds. No provider, signing, payment or production settings changed.
